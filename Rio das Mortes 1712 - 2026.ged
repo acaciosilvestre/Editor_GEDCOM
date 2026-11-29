@@ -685,7 +685,7 @@
 2 PLAC Varginha, Minas Gerais, Brazil
 1 FAMS @F19@
 0 @I50@ INDI
-1 NAME sebastiao silvestre /dias/
+1 NAME Sebastiao Silvestre /Dias/
 1 SEX M
 1 SOUR 19280927 - Sebastião Antonio Dias - batismo.pdf
 1 SOUR 19280915 - Sebastião Silvestre Dias - Certidão de nascimento.pdf
@@ -1750,6 +1750,8 @@
 1 SOUR 18890523 - Inventário - Rita Firmina Leonor.pdf
 1 SOUR 18840725 - Sabina - ex escrava de Rita Firmina Leonor.png
 1 SOUR 19040713 - Registro de Divisão de Terras - M de Deus.pdf
+1 ASSO @I2132@
+2 TYPE ESCRAVIZADO
 1 BIRT
 2 DATE 1818
 2 PLAC São João del Rei, Minas Gerais, Brazil
@@ -8307,6 +8309,9 @@
 1 NAME Micaela Preta de /Moraes/
 1 SEX F
 1 SOUR MANOEL ALVES VALLE.pdf
+1 SOUR 18050000 - registros de casamento - Manoel Joaquim de Araújo e Maria Francisca.pdf
+1 SOUR 17800102 - Ana - afilhada de Antônio Tavares da Silva e Micaela Preta de Moraes.pdf
+1 NOTE Antônio Tavares da Silva, filho de Ludovina e Domingos Tavares, é neto de Micaela Preta de Moraes
 1 BIRT
 2 DATE ABT 1712
 2 PLAC Barcelos, Braga, Portugal
@@ -8358,6 +8363,9 @@
 0 @I651@ INDI
 1 NAME Ludovina de Moraes /Siqueira/
 1 SEX F
+1 SOUR 18140930 - Termo de apresentação e juramento de Antônio Tavares e Micaela Roza.pdf
+1 SOUR 18141019 - habilitação ao casamento Antônio Tavares da Silva e Michaela Roza.pdf
+1 NOTE também conhecida como Ludovina Preta de Moraes
 1 BIRT
 2 DATE ABT 1736
 2 PLAC Brazil
@@ -8367,8 +8375,10 @@
 1 FAMC @F290@
 1 FAMS @F293@
 0 @I652@ INDI
-1 NAME Domingos Tavares da /Silva/
+1 NAME Domingos Tavares de /Jesus/
 1 SEX M
+1 SOUR 18140930 - Termo de apresentação e juramento de Antônio Tavares e Micaela Roza.pdf
+1 SOUR 18141019 - habilitação ao casamento Antônio Tavares da Silva e Michaela Roza.pdf
 1 BIRT
 2 DATE ABT 1732
 2 PLAC São João del Rei, Minas Gerais, Brazil
@@ -8378,6 +8388,7 @@
 0 @I653@ INDI
 1 NAME Inácio Alves /Valle/
 1 SEX M
+1 SOUR 17370407 - Ignácio filho de Manoel Alves Valle e Micaela Preta de Moraes.pdf
 1 BIRT
 2 DATE ABT 1737
 2 PLAC São João del Rei, Minas Gerais, Brazil
@@ -8449,6 +8460,7 @@
 0 @I659@ INDI
 1 NAME Joanna
 1 SEX F
+1 SOUR 17420700 - Joanna filha de Manoel Alves Vale e Micaela Preta de Moraes.pdf
 1 BIRT
 2 DATE 1742
 1 CHR
@@ -10884,6 +10896,7 @@
 0 @I869@ INDI
 1 NAME Maria de /Moraes/
 1 SEX F
+1 SOUR 18050000 - registros de casamento - Manoel Joaquim de Araújo e Maria Francisca.pdf
 1 BIRT
 2 DATE ABT 1704
 1 DEAT
@@ -22080,6 +22093,7 @@
 2 DATE 2 DEZ 1873
 2 PLAC Madre de Deus, Minas Gerais, Brasil
 1 FAMC @F54@
+1 FAMS @F854@
 0 @I1888@ INDI
 1 NAME Serafina
 1 SEX F
@@ -24084,6 +24098,67 @@
 2 DATE 3 DEZ 1879
 2 PLAC Madre de Deus, Minas Gerais, Brasil
 1 FAMC @F53@
+0 @I2132@ INDI
+1 NAME Joaquim
+1 SEX M
+1 SOUR 18851018 - Joaquim escravo de Rita Firmina Leonor.png
+1 ASSO @I130@
+2 TYPE SENHOR
+1 DEAT
+2 DATE 17 OUT 1885
+2 PLAC Madre de Deus, Minas Gerais, Brasil
+0 @I2133@ INDI
+1 NAME Antônio Tavares da /Silva/
+1 SEX M
+1 SOUR 18140930 - Termo de apresentação e juramento de Antônio Tavares e Micaela Roza.pdf
+1 SOUR 18140402 - óbito de Roza Maria da Conceição.pdf
+1 SOUR 18141019 - habilitação ao casamento Antônio Tavares da Silva e Michaela Roza.pdf
+1 FAMC @F293@
+0 @I2134@ INDI
+1 NAME Sebastião
+1 SEX M
+1 SOUR 19080121 - Sebastião.pdf
+1 BAPM
+2 DATE 21 JAN 1908
+2 PLAC Madre de Deus, Minas Gerais, Brasil
+1 BIRT
+2 DATE 19 NOV 1907
+2 PLAC Madre de Deus, Minas Gerais, Brasil
+1 FAMC @F56@
+1 FAMS @F853@
+0 @I2135@ INDI
+1 NAME Ozaides Fonseca /Leite/
+1 SEX F
+1 SOUR 19080121 - Sebastião.pdf
+1 FAMS @F853@
+0 @I2136@ INDI
+1 NAME Mariana Bernardina de /Carvalho/
+1 SEX F
+1 SOUR 19011118 - José Heráclides de Carvaho - casamento.pdf
+1 FAMS @F854@
+0 @I2137@ INDI
+1 NAME Maria
+1 SEX F
+1 SOUR 19080222 - Maria filha de José Heráclides.pdf
+1 BAPM
+2 DATE 22 FEV 1908
+2 PLAC Madre de Deus, Minas Gerais, Brasil
+1 BIRT
+2 DATE 29 DEZ 1907
+2 PLAC Madre de Deus, Minas Gerais, Brasil
+1 FAMC @F854@
+0 @I2138@ INDI
+1 NAME José
+1 SEX M
+1 SOUR 19080226 - José filho de Carlos Baptista de Carvalho.pdf
+1 NOTE padrinho: Horácio Plácido de Carvalho
+1 BAPM
+2 DATE 26 FEV 1908
+2 PLAC Madre de Deus, Minas Gerais, Brasil
+1 BIRT
+2 DATE 3 FEV 1908
+2 PLAC Madre de Deus, Minas Gerais, Brasil
+1 FAMC @F110@
 0 @F1@ FAM
 1 HUSB @I2@
 1 WIFE @I3@
@@ -24453,6 +24528,7 @@
 1 WIFE @I138@
 1 CHIL @I2126@
 1 CHIL @I2128@
+1 CHIL @I2134@
 1 MARR
 2 DATE 20 de fevereiro de 1892
 2 PLAC Madre de Deus de Minas, Minas Gerais, Brasil
@@ -24812,6 +24888,7 @@
 0 @F110@ FAM
 1 HUSB @I258@
 1 WIFE @I259@
+1 CHIL @I2138@
 0 @F111@ FAM
 1 HUSB @I260@
 1 WIFE @I261@
@@ -25965,6 +26042,7 @@
 0 @F293@ FAM
 1 HUSB @I652@
 1 WIFE @I651@
+1 CHIL @I2133@
 1 MARR
 2 DATE 1751
 2 PLAC São João del Rei, Minas Gerais, Brasil
@@ -29533,4 +29611,17 @@
 1 WIFE @I2125@
 1 CHIL @I2123@
 1 MARR
+0 @F853@ FAM
+1 HUSB @I2134@
+1 WIFE @I2135@
+1 MARR
+2 DATE 9 MAR 1948
+2 PLAC Barbacena, Minas Gerais, Brasil
+0 @F854@ FAM
+1 HUSB @I1887@
+1 WIFE @I2136@
+1 CHIL @I2137@
+1 MARR
+2 DATE 18 NOV 1901
+2 PLAC Madre de Deus, Minas Gerais, Brasil
 0 TRLR
