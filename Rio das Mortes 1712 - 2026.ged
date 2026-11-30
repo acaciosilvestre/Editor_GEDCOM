@@ -1851,6 +1851,8 @@
 1 SOUR 19040713 - Registro de Divisão de Terras - M de Deus.pdf
 1 SOUR 19231029 - Divisão de Terras - Andrelândia.pdf
 1 SOUR 19211104 - registro de divisão de terras - Faz dos Campos e Capão das Antas.pdf
+1 SOUR 19040707 - Antônio Ignácio Alves Lima credor do espólio de Anna Custódia Ribeiro.pdf
+1 SOUR 19021226 - Procuração de Antônio Ignácio Alves Lima.pdf
 1 NOTE Divisão da Fazenda das Pedras em 20 novembro 1900:
 2 CONT https://www.familysearch.org/ark:/61903/3:1:3QHK-8QL7-P9XV?view=fullText&keywords=Ign%C3%A1cio+Alves+Lima&searchForm=advanced&lang=pt
 1 BIRT
@@ -2323,8 +2325,10 @@
 1 SEX M
 1 SOUR 18811006 - Liberato - filho de Emilia Augusta de Carvalho Resende.pdf
 1 SOUR 19080719 - liberato - casamento - m deus.pdf
+1 SOUR 19100806 - Liberato Bernardino de Carvalho - transmissão de imóvel.pdf
 1 NOTE Padrinhos: Bernardino José Gomes Sandim e Rita de Cássia de Resende.
 1 NOTE Maria Margarida foi inventariada em 1914.
+1 NOTE Transmissão de imóvel de 1910 menciona Antônio Ignácio Alves Lima como confrontante.
 1 BIRT
 2 DATE 21 SEP 1881
 2 PLAC Nossa Senhora da Piedade do Rio Grande, Turvo, Minas Gerais, Brazil
@@ -2335,6 +2339,9 @@
 2 DATE 21 DEC 1913
 2 PLAC Madre de Deus de Minas, Minas Gerais, Brazil
 1 EVEN A Madrinha de Liberato, Rita de Cassia Resende, é mãe de Emília Augusta de Carvalho Resende
+1 RESI
+2 DATE 6 AGO 1910
+2 PLAC Madre de Deus de Minas, Minas Gerais, Brazil
 1 FAMC @F75@
 1 FAMS @F76@
 0 @I174@ INDI
@@ -3575,6 +3582,10 @@
 0 @I281@ INDI
 1 NAME Hipolita Justiniana /Peregrina/
 1 SEX F
+1 SOUR 18101021 - Joaquina filha de Manoel da Costa Maia e Hipolita Justiniana Peregrina.pdf
+1 SOUR 18210600 - Manoel da Costa Maia e Hipólita Justiniana Peregrina.pdf
+1 SOUR 18060627 - Francisco exposto em casa de Manoel da Costa Maia e Hipólita Justiniana Peregrina.pdf
+1 NOTE também conhecida como Hipolita Justiniana Maia
 1 BIRT
 2 DATE 20 OCT 1776
 2 PLAC São João del Rei, Minas Gerais, Brazil
@@ -3594,12 +3605,23 @@
 0 @I282@ INDI
 1 NAME Manoel da Costa /Maia/
 1 SEX M
+1 SOUR 18101021 - Joaquina filha de Manoel da Costa Maia e Hipolita Justiniana Peregrina.pdf
+1 SOUR 18011012 - Antônio filho de Manoel da Costa Maia e Hipólita Justiniana Peregrina.pdf
+1 SOUR 18210600 - Manoel da Costa Maia e Hipólita Justiniana Peregrina.pdf
+1 SOUR 18060627 - Francisco exposto em casa de Manoel da Costa Maia e Hipólita Justiniana Peregrina.pdf
 1 BIRT
 2 DATE 1775
 2 PLAC Santo Ildefonso, Porto, Porto, Portugal
 1 DEAT
 2 DATE BEF 1831
-2 PLAC Tiradentes, Minas Gerais, Brazil
+2 PLAC São José do Rio das Mortes, Minas Gerais, Brazil
+1 OCCU Sargento-Mor
+2 DATE 21 OUT 1810
+2 PLAC Santo Antônio da Vila de São José, Minas Gerais, Brasil
+1 OCCU Capitão
+2 DATE 16 OUT 1801
+2 PLAC Santo Antônio da Vila de São José, Minas Gerais, Brasil
+1 FAMC @F856@
 1 FAMS @F121@
 0 @I283@ INDI
 1 NAME José Álvares de /Lima/
@@ -5062,6 +5084,8 @@
 0 @I398@ INDI
 1 NAME Maria de Souza /Vieira/
 1 SEX F
+1 SOUR 17480502 - Maria filha de Manoel de Souza Vieira e Quiteria da Conceição.pdf
+1 NOTE padrinhos: André Vieira da Fonseca e Maria da Assumção, mulher de Amaro de Mendonça Coelho
 1 BIRT
 2 DATE ABT 1747
 2 PLAC Aiuruoca, Minas Gerais, Brazil
@@ -5070,9 +5094,6 @@
 2 PLAC Aiuruoca, Minas Gerais, Brazil
 1 DEAT
 2 DATE DECEASED
-1 BAPM
-2 DATE 2 MAY 1748
-2 PLAC Nossa Senhora da Conceição, Aiuruoca, Aiuruoca, Minas Gerais, Brazil
 1 FAMC @F172@
 0 @I399@ INDI
 1 NAME Manuel Alves /Pedrosa/
@@ -22282,6 +22303,7 @@
 1 NAME Anna Izabel de /Resende/
 1 SEX F
 1 SOUR 18980225 - Anna - filha de  João Batista de Paiva e Maria Izabel de Resende.pdf
+1 NOTE R@dr1g@
 1 _MEM José Tibúrcio a Ana Izabel.jpg
 1 BIRT
 2 DATE 25 FEV 1898
@@ -24159,6 +24181,60 @@
 2 DATE 3 FEV 1908
 2 PLAC Madre de Deus, Minas Gerais, Brasil
 1 FAMC @F110@
+0 @I2139@ INDI
+1 NAME Anna Alves /Lima/
+1 SEX F
+1 SOUR 18980918 - Ana filha de Antônio Ignácio e Mariana Victória.pdf
+1 SOUR 19160205 - casamento de Francisco Bernardino de Araújo e Anna Alves Lima.pdf
+1 BAPM
+2 DATE 18 SET 1898
+2 PLAC Madre de Deus, Minas Gerais, Brasil
+1 BIRT
+2 DATE 2 SET 1898
+2 PLAC Madre de Deus, Minas Gerais, Brasil
+1 FAMC @F56@
+1 FAMS @F855@
+0 @I2140@ INDI
+1 NAME Francisco Bernardino de /Araújo/
+1 SEX M
+1 SOUR 19160205 - casamento de Francisco Bernardino de Araújo e Anna Alves Lima.pdf
+1 FAMS @F855@
+0 @I2141@ INDI
+1 NAME Joaquina
+1 SEX F
+1 SOUR 18101021 - Joaquina filha de Manoel da Costa Maia e Hipolita Justiniana Peregrina.pdf
+1 BAPM
+2 DATE 21 OUT 1810
+2 PLAC São José do Rio das Mortes, Minas Gerais, Brasil
+1 BIRT
+2 DATE 14 OUT 1810
+2 PLAC São José do Rio das Mortes, Minas Gerais, Brasil
+1 FAMC @F121@
+0 @I2142@ INDI
+1 NAME Antônio
+1 SEX M
+1 SOUR 18011012 - Antônio filho de Manoel da Costa Maia e Hipólita Justiniana Peregrina.pdf
+1 BAPM
+2 DATE 12 OUT 1801
+2 PLAC Santo Antônio da Vila de São José, Minas Gerais, Brasil
+1 BIRT
+2 DATE 3 OUT 1801
+2 PLAC Santo Antônio da Vila de São José, Minas Gerais, Brasil
+1 FAMC @F121@
+0 @I2143@ INDI
+1 NAME Agostinho da /Costa/
+1 SEX M
+1 SOUR 18011012 - Antônio filho de Manoel da Costa Maia e Hipólita Justiniana Peregrina.pdf
+1 BIRT
+2 PLAC Freguesia de Agrella, Porto, Portugal
+1 FAMS @F856@
+0 @I2144@ INDI
+1 NAME Marianna de /Jezus/
+1 SEX F
+1 SOUR 18011012 - Antônio filho de Manoel da Costa Maia e Hipólita Justiniana Peregrina.pdf
+1 BIRT
+2 PLAC Santo Ildefonso, Porto, Portugal
+1 FAMS @F856@
 0 @F1@ FAM
 1 HUSB @I2@
 1 WIFE @I3@
@@ -24529,6 +24605,7 @@
 1 CHIL @I2126@
 1 CHIL @I2128@
 1 CHIL @I2134@
+1 CHIL @I2139@
 1 MARR
 2 DATE 20 de fevereiro de 1892
 2 PLAC Madre de Deus de Minas, Minas Gerais, Brasil
@@ -24953,6 +25030,8 @@
 0 @F121@ FAM
 1 HUSB @I282@
 1 WIFE @I281@
+1 CHIL @I2141@
+1 CHIL @I2142@
 1 MARR
 2 DATE 26 outubro 1800
 2 PLAC São João del Rei, Minas Gerais, Brasil
@@ -29624,4 +29703,15 @@
 1 MARR
 2 DATE 18 NOV 1901
 2 PLAC Madre de Deus, Minas Gerais, Brasil
+0 @F855@ FAM
+1 HUSB @I2140@
+1 WIFE @I2139@
+1 MARR
+2 DATE 5 FEV 1916
+2 PLAC Cidade do Turvo, Minas Gerais, Brasil
+0 @F856@ FAM
+1 HUSB @I2143@
+1 WIFE @I2144@
+1 CHIL @I282@
+1 MARR
 0 TRLR
