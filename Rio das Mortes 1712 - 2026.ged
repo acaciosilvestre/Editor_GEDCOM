@@ -3411,6 +3411,7 @@
 1 SOUR 17630214 - Capitão José Alves Lima - família.pdf
 1 SOUR 17630214 - José Alves Lima e Ana Maria da Conceição - casamento.pdf
 1 SOUR 18120000 - Ana Maria da Conceição - inventario.pdf
+1 SOUR 17630301 - Síntese Ana Maria da Conceição.pdf
 1 BIRT
 2 DATE 8 SEP 1745
 2 PLAC Aiuruoca, Minas Gerais, Brazil
@@ -4074,6 +4075,8 @@
 0 @I320@ INDI
 1 NAME Silveria Andreza de /Jesus/
 1 SEX F
+1 SOUR 17950208 - Silvéria filha de José Alves Pedrosa e Leonor da Assunção.pdf
+1 SOUR 18170526 - casamento de Manoel Jose de Mello de Silvéria Andreza de Jesus.pdf
 1 CHR
 2 DATE 8 FEB 1795
 2 PLAC Piedade do Rio Grande, Minas Gerais, Brazil
@@ -4085,6 +4088,8 @@
 0 @I321@ INDI
 1 NAME Manoel José de /Mello/
 1 SEX M
+1 SOUR 17791127 - Manoel filho de Cipriano Mello.pdf
+1 SOUR 18170526 - casamento de Manoel Jose de Mello de Silvéria Andreza de Jesus.pdf
 1 BIRT
 2 DATE 27 NOV 1779
 2 PLAC São Miguel, Azores, Portugal
@@ -4094,6 +4099,7 @@
 1 DEAT
 2 DATE 1874
 2 PLAC Santo Antônio do Aventureiro, Mar de Espanha, Minas Gerais, Brazil
+1 FAMC @F857@
 1 FAMS @F139@
 0 @I322@ INDI
 1 NAME Anna Claudina da /Assumpção/
@@ -4989,6 +4995,7 @@
 0 @I391@ INDI
 1 NAME Manuel /Gomes/
 1 SEX M
+1 SOUR 17630301 - José Alves Lima - filiação - Requerimento Santo Ofício.pdf
 1 BIRT
 2 DATE 16 NOV 1681
 2 PLAC Barcelos, Braga, Portugal
@@ -5002,6 +5009,8 @@
 0 @I392@ INDI
 1 NAME Francisca /Álvares/
 1 SEX F
+1 SOUR 16870823 - batismo de Francisca Álvares.pdf
+1 SOUR 17630301 - Síntese Ana Maria da Conceição.pdf
 1 BIRT
 2 DATE 23 AUG 1687
 2 PLAC Barcelos, Braga, Portugal
@@ -5028,6 +5037,7 @@
 1 SOUR 17420900 - Manoel de Souza Vieira - terras minerais.jpg
 1 SOUR 17420901 - Manoel de Souza Vieira - terras minerais.jpg
 1 SOUR 17480000 - Manoel de Souza Vieira - inventario.pdf
+1 SOUR 17630301 - Síntese Ana Maria da Conceição.pdf
 1 BIRT
 2 DATE 16 MAY 1704
 2 PLAC Rabo de Peixe, Ribeira Grande, São Miguel, Azores, Portugal
@@ -5173,6 +5183,7 @@
 0 @I403@ INDI
 1 NAME Ana Teresa de /Jesus/
 1 SEX F
+1 SOUR 17621015 - casamento de Antônio Dias de Gouveia e Ana Teresa de Jesus.pdf
 1 CHR
 2 DATE 25 NOV 1750
 2 PLAC São Miguel do Cajuru, São João del Rei, Minas Gerais, Brazil
@@ -5187,6 +5198,7 @@
 0 @I404@ INDI
 1 NAME Antônio Dias de /Gouveia/
 1 SEX M
+1 SOUR 17621015 - casamento de Antônio Dias de Gouveia e Ana Teresa de Jesus.pdf
 1 BIRT
 2 DATE ABT 1740
 2 PLAC São Pedro, Alvite, Cabeceiras de Basto, Braga, Portugal
@@ -5472,6 +5484,12 @@
 1 SOUR 17590623 - Antonio Fernandes Lima - sesmaria pt 2.jpg
 1 SOUR 18080430 -Bernardino Alves Pedrosa e Narcisa Maria do Nascimento-casamento-pt1.pdf
 1 SOUR 18080430 -Bernardino Alves Pedrosa e Narcisa Maria do Nascimento-casamento-pt2.pdf
+1 SOUR 18280921 - Traslado de Testamento de João Fernande Lima pt1.pdf
+1 SOUR 18280921 - Traslado de Testamento de João Fernande Lima pt2.pdf
+1 ASSO @I2155@
+2 TYPE ESCRAVIZADO
+1 ASSO @I2156@
+2 TYPE ESCRAVIZADO
 1 BIRT
 2 DATE ABT 1724
 2 PLAC Barcelos, Braga, Portugal
@@ -5485,9 +5503,9 @@
 1 SEX F
 1 SOUR 00000000 - Antonio Fernandes Lima.pdf
 1 SOUR 17950622 - Antonio Fernandes Lima e 18310110 - Rita Maria de São José.pdf
-1 SOUR 18280920 - Padre João Fernandes Lima pt1.pdf
-1 SOUR 18280920 - Padre João Fernandes Lima pt2.pdf
 1 SOUR 17100907 - Manoel Rodrigues Pires e 17100320 - Maria Jacinta.pdf
+1 SOUR 18280921 - Traslado de Testamento de João Fernande Lima pt1.pdf
+1 SOUR 18280921 - Traslado de Testamento de João Fernande Lima pt2.pdf
 1 BIRT
 2 DATE 13 MAR 1735
 2 PLAC Madalena, Pico, Azores, Portugal
@@ -5531,6 +5549,9 @@
 0 @I429@ INDI
 1 NAME João Fernandes /Lima/
 1 SEX M
+1 SOUR 18280921 - Traslado de Testamento de João Fernande Lima pt1.pdf
+1 SOUR 18280921 - Traslado de Testamento de João Fernande Lima pt2.pdf
+1 NOTE Padre
 1 BIRT
 2 DATE ABT 1752
 2 PLAC São João del Rei, Minas Gerais, Brazil
@@ -6988,6 +7009,7 @@
 0 @I543@ INDI
 1 NAME Gaspar /Alvares/
 1 SEX M
+1 SOUR 16850713 - casamento de Gaspar Álvarez e Ângela de Barros.pdf
 1 BIRT
 2 DATE 8 OCT 1645
 2 PLAC Refóios do Lima, Ponte de Lima, Viana do Castelo, Portugal
@@ -6998,6 +7020,7 @@
 0 @I544@ INDI
 1 NAME Angela de /Barros/
 1 SEX F
+1 SOUR 16850713 - casamento de Gaspar Álvarez e Ângela de Barros.pdf
 1 BIRT
 2 PLAC Vigo, Pontevedra, Galicia, Spain
 1 DEAT
@@ -10807,6 +10830,8 @@
 0 @I858@ INDI
 1 NAME Manuel Carvalho /Duarte/
 1 SEX M
+1 SOUR 17300509 - casamento de Manuel Carvalho Duarte e Bárbara Ferreira Brandão.pdf
+1 SOUR 00000000 - Os Carvalho Duarte no Sul de Minas.pdf
 1 CHR
 2 DATE 19 SEP 1692
 2 PLAC Lousada, Porto, Portugal
@@ -10821,6 +10846,11 @@
 0 @I859@ INDI
 1 NAME Bárbara Ferreira /Brandão/
 1 SEX F
+1 SOUR 17300509 - casamento de Manuel Carvalho Duarte e Bárbara Ferreira Brandão.pdf
+1 SOUR 17930000 - Inventário de Bárbara Ferreira Brandão.pdf
+1 SOUR 17920818 - Sepultamento de Inventário de Bárbara Ferreira Brandão pt1.pdf
+1 SOUR 17920818 - Sepultamento de Inventário de Bárbara Ferreira Brandão pt2.pdf
+1 SOUR 17920818 - Sepultamento de Inventário de Bárbara Ferreira Brandão pt3.pdf
 1 BIRT
 2 DATE 1717
 2 PLAC São Gonçalo, Rio de Janeiro, Brazil
@@ -10832,6 +10862,7 @@
 1 BURI
 2 DATE 17 AUG 1792
 2 PLAC Prados, Minas Gerais, Brazil
+1 FAMC @F858@
 1 FAMS @F383@
 0 @I860@ INDI
 1 NAME Isabel de Carvalho /Duarte/
@@ -22580,6 +22611,7 @@
 1 SOUR CERT.ELZA JPG.jpeg
 1 SOUR 18960321- Maria filha de Francisca Lucia da Silva.jpg
 1 SOUR 19910222 - maria lucia da silva - óbito.pdf
+1 NOTE padrinhos: Osório Martins Gonçalves e Maria Izabel
 1 DEAT
 1 BIRT
 2 DATE 21 MAR 1896
@@ -24235,6 +24267,116 @@
 1 BIRT
 2 PLAC Santo Ildefonso, Porto, Portugal
 1 FAMS @F856@
+0 @I2145@ INDI
+1 NAME Cipriano de /Mello/
+1 SEX M
+1 SOUR 17791127 - Manoel filho de Cipriano Mello.pdf
+1 BIRT
+2 DATE 16 SET 1747
+2 PLAC Igreja Matriz de São Jorge, Nordeste, São Miguel, Açores, Portugal
+1 FAMS @F857@
+0 @I2146@ INDI
+1 NAME Francisca Maria de /Medeiros/
+1 SEX F
+1 SOUR 17791127 - Manoel filho de Cipriano Mello.pdf
+1 BIRT
+2 DATE 26 SET 1745
+2 PLAC Maia, Ribeira Grande, São Miguel, Açores, Portugal
+1 FAMS @F857@
+0 @I2147@ INDI
+1 NAME Maria
+1 SEX F
+1 SOUR 18060727 - Maria filha de Manoel da Costa Maia e Hipolita Justiniana Peregrina.pdf
+1 BAPM
+2 DATE 27 JUL 1806
+2 PLAC Santo Antônio da Vila de São José, Minas Gerais, Brasil
+1 FAMC @F121@
+0 @I2148@ INDI
+1 NAME Severino da Costa /Maia/
+1 SEX M
+1 SOUR 19020912 - Severino da Costa Maia filho Manoel da Costa Maia e Hipolita Justiniana Peregrina.pdf
+1 NOTE Casado com Maria Agostinha de Resende. Registro de óbito listou filhos e idades.
+1 NOTE Causa da morte: Morte natural provocada por congestão e concussão cerebral.
+1 DEAT Conceição da Boa Vista, Termo de Leopoldina
+2 DATE 31 MAR 1900
+2 PLAC Leopoldina, Minas Gerais, Brasil
+1 BIRT
+2 DATE ABT 1816
+1 OCCU lavrador
+2 DATE 31 MAR 1900
+2 PLAC Leopoldina, Minas Gerais, Brasil
+1 FAMC @F121@
+0 @I2149@ INDI
+1 NAME Hipólita
+1 SEX F
+1 SOUR 18080304 - Hipólita filha de Severino Alves Lima e Ana Inácia da Fonseca.pdf
+1 BAPM
+2 DATE 4 MAR 1808
+2 PLAC Santo Antônio da Vila de São José, Minas Gerais, Brasil
+1 BIRT
+2 DATE 8 FEV 1808
+2 PLAC Santo Antônio da Vila de São José, Minas Gerais, Brasil
+0 @I2150@ INDI
+1 NAME José
+1 SEX M
+1 SOUR 18120722 - José filho de Manoel da Costa Maia e Hipolita Justiniana Peregrina.pdf
+1 BAPM
+2 DATE 22 JUL 1812
+2 PLAC Santo Antonio da Villa de São Joze
+1 BIRT
+2 DATE 13 JUL 1812
+2 PLAC Santo Antonio da Villa de São Joze
+1 FAMC @F121@
+0 @I2151@ INDI
+1 NAME Sebastião
+1 SEX M
+1 SOUR 18991008 - Sebastião filho de Francisca Lúcia da Silva.pdf
+1 NOTE padrinhos: Augusto Ribeiro da Silva e Maria Olivia de Jesus
+1 BAPM
+2 DATE 10 OUT 1899
+2 PLAC Madre de Deus, Minas Gerais, Brasil
+1 BIRT
+1 FAMC @F808@
+0 @I2152@ INDI
+1 NAME José
+1 SEX M
+1 SOUR 18940104 - José filho de Francisca Lúcia da Silva.pdf
+1 BAPM
+2 DATE 4 JAN 1894
+2 PLAC Madre de Deus, Minas Gerais, Brasil
+1 FAMC @F808@
+0 @I2153@ INDI
+1 NAME Verissimo Ribeiro /Salvado/
+1 SEX M
+1 SOUR 00000000 - Os Carvalho Duarte no Sul de Minas.pdf
+1 SOUR 17300509 - casamento de Manuel Carvalho Duarte e Bárbara Ferreira Brandão.pdf
+1 NOTE Faleceu "Sem testamento por não ter do que"
+1 DEAT nat/bat na Costa de Lisboa
+2 DATE 22 JAN 1766
+2 PLAC Prados, Minas Gerais, Brasil
+1 FAMS @F858@
+0 @I2154@ INDI
+1 NAME Maria Pereira /Pinta/
+1 SEX F
+1 SOUR 00000000 - Os Carvalho Duarte no Sul de Minas.pdf
+1 SOUR 17300509 - casamento de Manuel Carvalho Duarte e Bárbara Ferreira Brandão.pdf
+1 FAMS @F858@
+0 @I2155@ INDI
+1 NAME Domingos
+1 SEX M
+1 SOUR 17740530 - casamento de Domingos e Josefa.pdf
+1 NOTE Nação Angola
+1 ASSO @I424@
+2 TYPE SENHOR
+1 FAMS @F859@
+0 @I2156@ INDI
+1 NAME 👤Josefa
+1 SEX F
+1 SOUR 17740530 - casamento de Domingos e Josefa.pdf
+1 NOTE Nação Angola
+1 ASSO @I424@
+2 TYPE SENHOR
+1 FAMS @F859@
 0 @F1@ FAM
 1 HUSB @I2@
 1 WIFE @I3@
@@ -25032,6 +25174,9 @@
 1 WIFE @I281@
 1 CHIL @I2141@
 1 CHIL @I2142@
+1 CHIL @I2147@
+1 CHIL @I2148@
+1 CHIL @I2150@
 1 MARR
 2 DATE 26 outubro 1800
 2 PLAC São João del Rei, Minas Gerais, Brasil
@@ -25383,7 +25528,7 @@
 1 HUSB @I404@
 1 WIFE @I403@
 1 MARR
-2 DATE 15 de outubro de 1766
+2 DATE 15 de outubro de 1762
 2 PLAC São Miguel do Cajuru, São João del Rei, Minas Gerais, Brasil
 0 @F177@ FAM
 1 HUSB @I406@
@@ -29480,6 +29625,8 @@
 0 @F808@ FAM
 1 WIFE @I1944@
 1 CHIL @I1943@
+1 CHIL @I2151@
+1 CHIL @I2152@
 0 @F809@ FAM
 1 HUSB @I1947@
 1 WIFE @I1948@
@@ -29714,4 +29861,20 @@
 1 WIFE @I2144@
 1 CHIL @I282@
 1 MARR
+0 @F857@ FAM
+1 HUSB @I2145@
+1 WIFE @I2146@
+1 CHIL @I321@
+1 MARR
+0 @F858@ FAM
+1 HUSB @I2153@
+1 WIFE @I2154@
+1 CHIL @I859@
+1 MARR
+0 @F859@ FAM
+1 HUSB @I2155@
+1 WIFE @I2156@
+1 MARR
+2 DATE 30 MAI 1774
+2 PLAC Ibertioga, Minas Gerais, Brasil
 0 TRLR
