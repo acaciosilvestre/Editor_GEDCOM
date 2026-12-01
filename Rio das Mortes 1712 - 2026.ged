@@ -12502,6 +12502,9 @@
 0 @I994@ INDI
 1 NAME Jacinta Ponciana /Branquinho/
 1 SEX F
+1 SOUR 17800910 - Jacinta filha de Joaquim Gomes Branquinho e Maria Victoria.pdf
+1 SOUR 18420000 - Jacinta Ponciana Branquinho - testamento.pdf
+1 NOTE O Capitão Domingos dos Reis Silva, padrinho de Jacinta, era genro do Coronel Severino Ramos, cujo filho Joaquim Fernandes Ribeiro de Rezende, casou-se com Jacinta.
 1 BIRT
 2 DATE 1780
 2 PLAC São João del Rei, Minas Gerais, Brazil
@@ -12514,6 +12517,7 @@
 1 BURI
 2 DATE JUN 1840
 2 PLAC Lavras, Minas Gerais, Brazil
+1 FAMC @F860@
 1 FAMS @F446@
 0 @I995@ INDI
 1 NAME Maria Clara de /Resende/
@@ -24377,6 +24381,27 @@
 1 ASSO @I424@
 2 TYPE SENHOR
 1 FAMS @F859@
+0 @I2157@ INDI
+1 NAME João
+1 SEX M
+1 SOUR 17850101 - João filho de Antônio Rodrigues Pires e Theresa Maria de Jesus.pdf
+1 NOTE Antônio Rodrigues Pires (pai) e Rita Maria de São José (madrinha) eram irmãos, filhos de Manuel Rodrigues Pires e Maria Jacinta
+1 BAPM Capela da Piedade
+2 DATE 1 JAN 1785
+2 PLAC São João del Rei, Minas Gerais, Brasil
+1 FAMC @F269@
+0 @I2158@ INDI
+1 NAME Joaquim Gomes /Branquinho/
+1 SEX M
+1 SOUR 17800910 - Jacinta filha de Joaquim Gomes Branquinho e Maria Victoria.pdf
+1 SOUR 18420000 - Jacinta Ponciana Branquinho - testamento.pdf
+1 FAMS @F860@
+0 @I2159@ INDI
+1 NAME Maria Victoria dos /Reis/
+1 SEX F
+1 SOUR 17800910 - Jacinta filha de Joaquim Gomes Branquinho e Maria Victoria.pdf
+1 SOUR 18420000 - Jacinta Ponciana Branquinho - testamento.pdf
+1 FAMS @F860@
 0 @F1@ FAM
 1 HUSB @I2@
 1 WIFE @I3@
@@ -26117,6 +26142,7 @@
 0 @F269@ FAM
 1 HUSB @I602@
 1 WIFE @I603@
+1 CHIL @I2157@
 1 MARR
 2 DATE aproximadamente 1760
 2 PLAC Barbacena, Minas Gerais, Brasil
@@ -29877,4 +29903,9 @@
 1 MARR
 2 DATE 30 MAI 1774
 2 PLAC Ibertioga, Minas Gerais, Brasil
+0 @F860@ FAM
+1 HUSB @I2158@
+1 WIFE @I2159@
+1 CHIL @I994@
+1 MARR
 0 TRLR
