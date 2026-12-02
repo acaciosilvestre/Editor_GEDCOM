@@ -1491,6 +1491,14 @@
 1 NAME Joao Gonsalves /Braga/
 1 SEX M
 1 SOUR 18630815 - João Antonio Goncalves e Maria Claudina Meireles - casamento.pdf
+1 NOTE A Fazenda Taquaral pertencia a Alexandre Gomes Branquinho, que falecera no ano anterior (29 de junho de 1862) ao casamento de João Gonçalves Braga e Maria Claudina Meirelles. A fazenda estava sendo objeto de inventário.
+1 NOTE Testemunhas do casamento: Severino Ribeiro de Rezende, sobrinho materno de Alexandre Gomes Branquinho, irmão de sua mãe Jacinta Ponciana Branquinho. Alexandre Gomes Branquinho era casado com  Ana Emídia de Resende (irmã mais velha de Severino, o que o tornava também seu cunhado).
+2 CONT 
+2 CONT A Segunda Testemunha (Custódio Vilella Palmeira): Custódio era genro do falecido Alexandre Gomes Branquinho e sobrinho
+2 CONT de Severino Ribeiro de Rezende, pois era casado com Jacinta Ponciana de Resende (filha de Alexandre Gomes Branquinho e
+2 CONT Ana Emídia de Resende, batizada com o nome da avó)
+2 CONT 
+2 CONT 
 1 DEAT
 2 DATE DECEASED
 1 FAMC @F765@
@@ -1506,6 +1514,9 @@
 0 @I114@ INDI
 1 NAME Antonio
 1 SEX M
+1 SOUR 18651218 - Antonio Meirelles.pdf
+1 NOTE A sobrinha de Severino (a homônima Jacinta Ponciana de Rezende, filha de seu irmão Antônio Abdenago de Rezende — com quem Severino, aliás, veio a se casar em segundas núpcias após ficar viúvo) foi madrinha de batismo de Antônio, tendo como padrinho José Vilela de Resende
+2 CONT (outro genro de Alexandre Gomes Branquinho, casado com Ana Celestina de Resende). Severino foi testemunha do casamento dos pais de Antônio na Fazenda Taquaral
 1 BIRT
 2 DATE 1 DEC 1865
 2 PLAC Carmo da Cachoeira, Minas Gerais, Brazil
@@ -1575,6 +1586,7 @@
 1 NAME Pudenciana /Braga/
 1 SEX F
 1 SOUR 18811208 - Pudenciana - Filha de Joao Gonçalves Braga.pdf
+1 SOUR 18831220 - óbito de Pudenciana.pdf
 1 BIRT
 2 DATE 8 DEC 1881
 2 PLAC Carmo da Cachoeira, Minas Gerais, Brazil
@@ -1690,7 +1702,6 @@
 1 SEX M
 1 SOUR 18001020 - José Ignácio Alves Lima - batismo.pdf
 1 SOUR 18450705 - Claudina Justiniana de Jesus - Inventário.pdf
-1 SOUR 17620914 - Ana - filha de Joaquim Lopes Siqueira - padrinhos José Ignácio e Rita Firmina - Estevão e Mariana - escravos.pdf
 1 SOUR 18490525 - Felisbina Maria da Conceição - inventario(josé ignacio alves lima).pdf
 1 SOUR 18560328 - José Ignácio Alves Lima (terras).pdf
 1 SOUR 18460222 - Jose Ignacio Alves Lima - 2 casamento.pdf
@@ -1701,6 +1712,7 @@
 1 SOUR 18420217 - José Ignacio assina manifesto sobre revolta de 1842 - O Maiorista.pdf
 1 SOUR 18831019 - O Arauto de Minas - Ano VII No. 31.pdf
 1 SOUR 18400816 - José Ignácio Alves Lima - Relação de Habitantes de Madre de Deus.pdf
+1 SOUR 18620914 - Ana - filha de Joaquim Lopes Siqueira - padrinhos José Ignácio e Rita Firmina - Estevão e Mariana - escravos.pdf
 1 NOTE 1856 - Registro de terras: Capão das Antas, Retiro Velho e Carumbé.
 1 NOTE Conteúdo da edição "O Astro de Minas". A página (número 4) traz um edital da Câmara Municipal de São João del-Rei datado de 28 de janeiro de 1837. O texto lista os cidadãos juramentados e empossados no cargo de Juiz de Paz nos diversos distritos da vila (como Distrito da Vila, Cajuru, Santo Antônio do Rio das Mortes, Piedade do Rio Grande, Madre de Deus, Carrancas, Nazaré, entre outros), correspondente à edição nº 1433, publicada em 4 de fevereiro de 1837.
 1 ASSO @I1972@
@@ -1716,6 +1728,10 @@
 1 ASSO @I1981@
 2 TYPE ESCRAVIZADO
 1 ASSO @I1988@
+2 TYPE ESCRAVIZADO
+1 ASSO @I2166@
+2 TYPE ESCRAVIZADO
+1 ASSO @I2163@
 2 TYPE ESCRAVIZADO
 1 BIRT
 2 DATE 20 OCT 1800
@@ -1821,6 +1837,12 @@
 1 _MEM José Bernardino do Carmo Sandim.jpg
 1 _MEM Emília Augusta e José Bernardino.jpg
 1 ASSO @I2115@
+2 TYPE ESCRAVIZADO
+1 ASSO @I2165@
+2 TYPE ESCRAVIZADO
+1 ASSO @I2168@
+2 TYPE ESCRAVIZADO
+1 ASSO @I2162@
 2 TYPE ESCRAVIZADO
 1 BIRT
 2 DATE ABT 1851
@@ -1939,6 +1961,16 @@
 1 SEX F
 1 SOUR 18780612 - José Bernardino do Carmo Sandim e Claudina Maria de Jesus - casamento.pdf
 1 SOUR 18791219 - Claudina Antonia de Jesus - inventário.pdf
+1 ASSO @I2162@
+2 TYPE ESCRAVIZADO
+1 ASSO @I2163@
+2 TYPE ESCRAVIZADO
+1 ASSO @I2166@
+2 TYPE ESCRAVIZADO
+1 ASSO @I2165@
+2 TYPE ESCRAVIZADO
+1 ASSO @I2168@
+2 TYPE ESCRAVIZADO
 1 BIRT
 2 DATE 1860
 2 PLAC Madre de Deus de Minas, Minas Gerais, Brazil
@@ -5520,8 +5552,9 @@
 0 @I426@ INDI
 1 NAME Rita Maria de São /José/
 1 SEX F
+1 SOUR 18510621 - Rita filha de Antônio Fernandes Lima e Rita Maria de São José.pdf
 1 CHR
-2 DATE 30 JUN 1750
+2 DATE 21 JUN 1751
 2 PLAC Ibertioga, Minas Gerais, Brazil
 1 DEAT
 2 DATE BEF 1829
@@ -5605,6 +5638,7 @@
 0 @I434@ INDI
 1 NAME Francisco Fernandes /Lima/
 1 SEX M
+1 SOUR 17880122 - casamento de Francisco Fernandes Lima e Joaquina Antônia Pereira da Silva.pdf
 1 CHR
 2 DATE 19 JAN 1764
 2 PLAC Ibertioga, Minas Gerais, Brazil
@@ -5621,6 +5655,7 @@
 0 @I435@ INDI
 1 NAME Joaquina Antônia Pereira da /Silva/
 1 SEX F
+1 SOUR 17880122 - casamento de Francisco Fernandes Lima e Joaquina Antônia Pereira da Silva.pdf
 1 BIRT
 2 DATE 1770
 2 PLAC Brazil
@@ -5629,6 +5664,7 @@
 2 PLAC Ibertioga, Minas Gerais, Brazil
 1 DEAT
 2 DATE DECEASED
+1 FAMC @F861@
 1 FAMS @F192@
 0 @I436@ INDI
 1 NAME Manoel Fernandes /Lima/
@@ -5655,6 +5691,7 @@
 0 @I438@ INDI
 1 NAME José Fernandes /Lima/
 1 SEX M
+1 SOUR 17721214 - José filho de Antônio Fernandes Lima e Rita Maria de São José.pdf
 1 CHR
 2 DATE 14 DEC 1772
 2 PLAC Ibertioga, Minas Gerais, Brazil
@@ -24374,7 +24411,7 @@
 2 TYPE SENHOR
 1 FAMS @F859@
 0 @I2156@ INDI
-1 NAME 👤Josefa
+1 NAME Josefa
 1 SEX F
 1 SOUR 17740530 - casamento de Domingos e Josefa.pdf
 1 NOTE Nação Angola
@@ -24384,10 +24421,10 @@
 0 @I2157@ INDI
 1 NAME João
 1 SEX M
-1 SOUR 17850101 - João filho de Antônio Rodrigues Pires e Theresa Maria de Jesus.pdf
+1 SOUR 17810101 - João filho de Antônio Rodrigues Pires e Theresa Maria de Jesus.pdf
 1 NOTE Antônio Rodrigues Pires (pai) e Rita Maria de São José (madrinha) eram irmãos, filhos de Manuel Rodrigues Pires e Maria Jacinta
 1 BAPM Capela da Piedade
-2 DATE 1 JAN 1785
+2 DATE 1 JAN 1781
 2 PLAC São João del Rei, Minas Gerais, Brasil
 1 FAMC @F269@
 0 @I2158@ INDI
@@ -24402,6 +24439,97 @@
 1 SOUR 17800910 - Jacinta filha de Joaquim Gomes Branquinho e Maria Victoria.pdf
 1 SOUR 18420000 - Jacinta Ponciana Branquinho - testamento.pdf
 1 FAMS @F860@
+0 @I2160@ INDI
+1 NAME Thomaz Pereira da /Silva/
+1 SEX M
+1 SOUR 17880122 - casamento de Francisco Fernandes Lima e Joaquina Antônia Pereira da Silva.pdf
+1 FAMS @F861@
+0 @I2161@ INDI
+1 NAME Antônia Martins /Bahia/
+1 SEX F
+1 SOUR 17880122 - casamento de Francisco Fernandes Lima e Joaquina Antônia Pereira da Silva.pdf
+1 FAMS @F861@
+0 @I2162@ INDI
+1 NAME Joanna
+1 SEX F
+1 SOUR 18791219 - Claudina Antonia de Jesus - inventário.pdf
+1 NOTE Transferida a José Bernardino do Carmo Sandim por partilha dos bens deixados pelo falecimento de Claudina Antônia de Jesus em 1879.
+1 ASSO @I143@
+2 TYPE SENHOR
+1 ASSO @I135@
+2 TYPE SENHOR
+1 BIRT
+2 DATE ABT 1869
+2 PLAC Madre de Deus, Minas Gerais, Brasil
+1 FAMC @F862@
+0 @I2163@ INDI
+1 NAME João /Bernardo/
+1 SEX M
+1 SOUR 18791219 - Claudina Antonia de Jesus - inventário.pdf
+1 NOTE Transferido a José Ignácio Alves Lima por partilha dos bens deixados pelo falecimento de Claudina Antônia de Jesus em 1879.
+1 ASSO @I143@
+2 TYPE SENHOR
+1 ASSO @I129@
+2 TYPE SENHOR
+1 BIRT
+2 DATE ABT 1866
+2 PLAC Madre de Deus, Minas Gerais, Brasil
+1 FAMC @F862@
+0 @I2164@ INDI
+1 NAME Bernarda
+1 SEX F
+1 SOUR 18791219 - Claudina Antonia de Jesus - inventário.pdf
+1 FAMS @F862@
+0 @I2165@ INDI
+1 NAME Geraldo
+1 SEX M
+1 SOUR 18791219 - Claudina Antonia de Jesus - inventário.pdf
+1 NOTE Transferido a José Bernardino do Carmo Sandim por partilha dos bens deixados pelo falecimento de Claudina Antônia de Jesus em 1879.
+1 ASSO @I143@
+2 TYPE SENHOR
+1 ASSO @I135@
+2 TYPE SENHOR
+1 BIRT
+2 DATE ABT 1864
+2 PLAC Madre de Deus, Minas Gerais, Brasil
+1 FAMC @F863@
+0 @I2166@ INDI
+1 NAME Anna
+1 SEX F
+1 SOUR 18791219 - Claudina Antonia de Jesus - inventário.pdf
+1 NOTE Transferida a José Ignácio Alves Lima por partilha dos bens deixados pelo falecimento de Claudina Antônia de Jesus em 1879.
+1 NOTE crioula
+1 ASSO @I143@
+2 TYPE SENHOR
+1 ASSO @I129@
+2 TYPE SENHOR
+1 BIRT
+2 DATE ABT 1868
+2 PLAC Madre de Deus, Minas Gerais, Brasil
+1 FAMC @F863@
+0 @I2167@ INDI
+1 NAME Josepha
+1 SEX F
+1 SOUR 18791219 - Claudina Antonia de Jesus - inventário.pdf
+1 FAMS @F863@
+0 @I2168@ INDI
+1 NAME Theodora
+1 SEX F
+1 SOUR 18791219 - Claudina Antonia de Jesus - inventário.pdf
+1 NOTE Transferida a José Bernardino do Carmo Sandim por partilha dos bens deixados pelo falecimento de Claudina Antônia de Jesus em 1879.
+1 ASSO @I143@
+2 TYPE SENHOR
+1 ASSO @I135@
+2 TYPE SENHOR
+1 BIRT
+2 DATE ABT 1864
+2 PLAC Madre de Deus, Minas Gerais, Brasil
+1 FAMC @F864@
+0 @I2169@ INDI
+1 NAME Bárbara
+1 SEX F
+1 SOUR 18791219 - Claudina Antonia de Jesus - inventário.pdf
+1 FAMS @F864@
 0 @F1@ FAM
 1 HUSB @I2@
 1 WIFE @I3@
@@ -29908,4 +30036,20 @@
 1 WIFE @I2159@
 1 CHIL @I994@
 1 MARR
+0 @F861@ FAM
+1 HUSB @I2160@
+1 WIFE @I2161@
+1 CHIL @I435@
+1 MARR
+0 @F862@ FAM
+1 WIFE @I2164@
+1 CHIL @I2162@
+1 CHIL @I2163@
+0 @F863@ FAM
+1 WIFE @I2167@
+1 CHIL @I2166@
+1 CHIL @I2165@
+0 @F864@ FAM
+1 WIFE @I2169@
+1 CHIL @I2168@
 0 TRLR
