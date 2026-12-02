@@ -1848,7 +1848,7 @@
 2 DATE ABT 1851
 2 PLAC Minas Gerais, Brazil
 1 DEAT
-2 DATE 1899
+2 DATE 1900
 2 PLAC Minas Gerais, Brazil
 1 FAMC @F749@
 1 FAMS @F54@
@@ -12100,6 +12100,7 @@
 0 @I965@ INDI
 1 NAME Alexandre Gomes do /Nascimento/
 1 SEX M
+1 SOUR 17930509 - casamento de Alexandre Gomes do Nascimento.pdf
 1 BIRT
 2 DATE 17 DEC 1767
 2 PLAC Santo Antônio da Ibertioga, Barbacena, Minas Gerais, Brazil
@@ -20482,6 +20483,7 @@
 1 NAME Joaquim Antônio Gomes /Sandim/
 1 SEX M
 1 SOUR 18541226 - Antônio - Filho de Joaquim Antônio Gomes Sandim e Carolina Leopoldina de Jesus.pdf
+1 SOUR 18690817 - óbito de Joaquim Gomes Sandim.pdf
 1 BIRT
 2 DATE 1812
 2 PLAC Minas Gerais, Brasil
@@ -22064,7 +22066,7 @@
 0 @I1875@ INDI
 1 NAME Antônio
 1 SEX M
-1 SOUR 18541226 - Antônio - Filho de Joaquim Antônio Gomes Sandim e Carolina Leopoldina de Jesus.pdf
+1 SOUR 18641226 - Antônio - Filho de Joaquim Antônio Gomes Sandim e Carolina Leopoldina de Jesus.pdf
 1 BIRT
 2 DATE 26 DEZ 1854
 2 PLAC São João del Rei, Minas Gerais, Brasil
@@ -22124,13 +22126,13 @@
 0 @I1881@ INDI
 1 NAME Esmeraldina Batista de /Rezende/
 1 SEX F
-1 SOUR 19960214 - Esmeraldina Batista de Rezende - óbito.pdf
 1 SOUR 19050508 - batismo de Esmeraldina.pdf
+1 SOUR 19760214 - Esmeraldina Batista de Rezende - óbito.pdf
 1 BIRT
-2 DATE 1906
+2 DATE ABT 1906
 2 PLAC Madre de Deus, Minas Gerais, Brasil
 1 DEAT SANTA CASA EM SÃO JOÃO DEL REI - MG.
-2 DATE 14 FEV 1996
+2 DATE 14 FEV 1976
 2 PLAC São João del Rei, Minas Gerais, Brasil
 1 FAMC @F783@
 1 FAMS @F782@
@@ -24530,6 +24532,24 @@
 1 SEX F
 1 SOUR 18791219 - Claudina Antonia de Jesus - inventário.pdf
 1 FAMS @F864@
+0 @I2170@ INDI
+1 NAME Ambrosina
+1 SEX F
+1 SOUR 18630614 - Ambrosina filha de Joaquim Antônio Gomes Sandim e Carolina Leopoldina.pdf
+1 BIRT
+2 DATE 22 MAI 1863
+2 PLAC São João del Rei, Minas Gerais, Brasil
+1 BAPM
+2 DATE 14 JUN 1863
+2 PLAC São João del Rei, Minas Gerais, Brasil
+1 FAMC @F781@
+0 @I2171@ INDI
+1 NAME João
+1 SEX M
+1 SOUR 18611001 - João filho de Joaquim Antônio Gomes Sandim.pdf
+1 BAPM nascido há um mês
+2 DATE 1 OUT 1861
+2 PLAC São João del Rei, Minas Gerais, Brasil
 0 @F1@ FAM
 1 HUSB @I2@
 1 WIFE @I3@
@@ -29614,6 +29634,7 @@
 1 HUSB @I1724@
 1 WIFE @I1874@
 1 CHIL @I1875@
+1 CHIL @I2170@
 1 MARR
 0 @F782@ FAM
 1 HUSB @I1879@
