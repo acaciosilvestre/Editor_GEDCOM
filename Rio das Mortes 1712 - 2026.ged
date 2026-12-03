@@ -316,6 +316,9 @@
 0 @I18@ INDI
 1 NAME maria de jesus alves /ribeiro/
 1 SEX F
+1 SOUR 19471211 - Maria de Jesus Alves Ribeiro - Certidão de Nascimento.pdf
+1 SOUR 19231115 - MARIA DE JESUS ALVES RIBEIRO - Nascimento - Certidão.pdf
+1 SOUR 20110221 - Maria de Jesus Alves Ribeiro - pesquisa de óbito.pdf
 1 _MEM P8310180.JPG
 1 _MEM P9070265.JPG
 1 _MEM P9070290.JPG
@@ -323,7 +326,7 @@
 1 _MEM PA120024.JPG
 1 _MEM PA120036.AVI
 1 BIRT
-2 DATE 15 NOV 1924
+2 DATE 15 NOV 1923
 2 PLAC Cruzília, Cruzília, Minas Gerais, Brazil
 1 DEAT
 2 DATE 21 FEB 2011
@@ -333,6 +336,8 @@
 0 @I19@ INDI
 1 NAME Anna Alves /Ribeiro/
 1 SEX F
+1 SOUR 19480701 - Anna Alves Ribeiro - proclamas de casamento.pdf
+1 SOUR 19480701 - casamenro de Laurindo Arruda e Anna Alves Ribeiro.pdf
 1 _MEM P8310185.JPG
 1 _MEM P9060171.JPG
 1 _MEM P8310170.JPG
@@ -402,6 +407,8 @@
 0 @I23@ INDI
 1 NAME Terezinha Sergia /Ribeiro/
 1 SEX F
+1 SOUR 19551019 - Terezinha Sergia Ribeiro - proclamas de casamento.pdf
+1 SOUR 19551112 - Terezinha Sergia Ribeiro - casamento.pdf
 1 _MEM P9060162.JPG
 1 _MEM P9070256.JPG
 1 _MEM P9060209.JPG
@@ -420,6 +427,7 @@
 1 NAME José Ribeiro Da /Silva/
 1 SEX M
 1 SOUR 19810126 - José Ribeiro da Silva - atestado de óbito.pdf
+1 SOUR 19551112 - Terezinha Sergia Ribeiro - casamento.pdf
 1 _MEM P9060197.JPG
 1 _MEM P9060111.JPG
 1 BIRT
@@ -541,6 +549,7 @@
 0 @I34@ INDI
 1 NAME José Alves /Ribeiro/
 1 SEX M
+1 SOUR 19620805 - José Alves Ribeiro - proclamas de casamento.pdf
 1 _MEM P8310306.JPG
 1 _MEM P8310310.JPG
 1 BIRT
@@ -554,15 +563,18 @@
 0 @I35@ INDI
 1 NAME Josefa Silvestre da /Silva/
 1 SEX F
+1 SOUR 19620805 - José Alves Ribeiro - proclamas de casamento.pdf
 1 BIRT
 2 DATE 9 SEP 1942
 2 PLAC Palmeirina, Pernambuco, Brazil
 1 DEAT
 2 PLAC São Paulo, São Paulo, Brazil
+1 FAMC @F874@
 1 FAMS @F12@
 0 @I36@ INDI
 1 NAME Maria Irene Alves /Ribeiro/
 1 SEX F
+1 SOUR 19591217 - Maria Irene Ribeiro - proclamas de casamento.pdf
 1 _MEM 1958 - batismo de Raquel Aparecida Lima.jpg
 1 _MEM P8310313.JPG
 1 _MEM P9070377.JPG
@@ -575,6 +587,7 @@
 0 @I37@ INDI
 1 NAME José Arcelino /Ramos/
 1 SEX M
+1 SOUR 19591217 - Maria Irene Ribeiro - proclamas de casamento.pdf
 1 BIRT
 2 DATE 5 MAY 1937
 2 PLAC Carnaíba, Pernambuco, Brazil
@@ -583,10 +596,12 @@
 1 EVEN Publicação no Diário Oficial do Estado de São Paulo
 2 DATE 17 DEC 1959
 2 PLAC São Paulo, Brazil
+1 FAMC @F875@
 1 FAMS @F13@
 0 @I38@ INDI
 1 NAME Joaquim Tarciso Alves /Ribeiro/
 1 SEX M
+1 SOUR 19651225 - Joaquim Tarciso Alves Ribeiro - Certidão de Casamento.pdf
 1 _MEM P8290111.JPG
 1 _MEM P8310187.JPG
 1 _MEM P8290157.JPG
@@ -2366,6 +2381,7 @@
 1 SEX M
 1 SOUR 18980129 - Manoel - filho de Eugênio Ribeiro da Silva e Zeferina Maria de Jesus.jpg
 1 SOUR 19650730 - Manoel Ribeiro da Silva - óbito.pdf
+1 SOUR 19551230 - Manoel Ribeiro da Silva - proclamas de casamento.pdf
 1 BIRT
 2 DATE 29 JAN 1898
 2 PLAC São Sebastião da Vitória, São João del Rei, Minas Gerais, Brazil
@@ -24728,6 +24744,55 @@
 1 SOUR 19120113 - Antônio Bernardino de Araújo - segundo casamento.pdf
 1 _MEM Ana Matildes de Carvalho.jpg
 1 FAMS @F873@
+0 @I2187@ INDI
+1 NAME Sidney Tadeu /Arruda/
+1 SEX M
+1 SOUR 19550608 - sidney tadeu arruda - nascimento.jpg
+1 _MEM PA130086.JPG
+1 _MEM PA130083.JPG
+1 _MEM PA130085.JPG
+1 _MEM PA130088_2.JPG
+1 BIRT Saúde
+2 DATE 6 JUN 1955
+2 PLAC São Paulo, São Paulo, Brasil
+1 FAMC @F4@
+0 @I2188@ INDI
+1 NAME Jacilda /Arruda/
+1 SEX F
+1 SOUR 19640402 - Jacilda - adoção.pdf
+1 NOTE ...  à margem do assentamento de nascimento de
+2 CONT JACILDA TORO GARCIA , lavrado neste cartório no Livro número A - 74 , à folhas 336
+2 CONT e sob número 33.557 ; talão número 145 , à pag . 115 ...
+1 NOTE ; a registrada em virtude da adoção
+2 CONT passou a chamar - se JACILDA ARRUDA , e neta paterna de Antonio de Arruda Filho e
+2 CONT dona Joaquina Assumção  e materna de Hildebrando Alves Ribeiro e dona Zeferina
+2 CONT Sergia de Jesus ...
+1 _MEM P9070281.JPG
+1 _MEM P9070323.JPG
+0 @I2189@ INDI
+1 NAME Joaquim Silvestre da /Silva/
+1 SEX M
+1 SOUR 19620805 - José Alves Ribeiro - proclamas de casamento.pdf
+1 FAMS @F874@
+0 @I2190@ INDI
+1 NAME Maria Francisca da /Silva/
+1 SEX F
+1 SOUR 19620805 - José Alves Ribeiro - proclamas de casamento.pdf
+1 FAMS @F874@
+0 @I2191@ INDI
+1 NAME Viturina Maria da /Conceição/
+1 SEX F
+1 SOUR 19591217 - Maria Irene Ribeiro - proclamas de casamento.pdf
+1 SOUR 20050301 - óbito de Arcelino Ramos da Silva.pdf
+1 SOUR 19670404 - óbito de Manoel Arcelino Ramos.pdf
+1 FAMS @F875@
+0 @I2192@ INDI
+1 NAME Manoel Arcelino /Ramos/
+1 SEX M
+1 SOUR 19591217 - Maria Irene Ribeiro - proclamas de casamento.pdf
+1 SOUR 20050301 - óbito de Arcelino Ramos da Silva.pdf
+1 SOUR 19670404 - óbito de Manoel Arcelino Ramos.pdf
+1 FAMS @F875@
 0 @F1@ FAM
 1 HUSB @I2@
 1 WIFE @I3@
@@ -24775,6 +24840,7 @@
 1 HUSB @I20@
 1 WIFE @I19@
 1 CHIL @I2172@
+1 CHIL @I2187@
 1 MARR
 2 DATE 1 de julho de 1948
 2 PLAC Saúde, São Paulo, São Paulo, Brasil
@@ -30289,5 +30355,15 @@
 1 HUSB @I2185@
 1 WIFE @I2186@
 1 CHIL @I2184@
+1 MARR
+0 @F874@ FAM
+1 HUSB @I2189@
+1 WIFE @I2190@
+1 CHIL @I35@
+1 MARR
+0 @F875@ FAM
+1 HUSB @I2192@
+1 WIFE @I2191@
+1 CHIL @I37@
 1 MARR
 0 TRLR
