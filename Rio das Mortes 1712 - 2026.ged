@@ -47,6 +47,15 @@
 1 SOUR 19731116 - Ramiro Silvestre - Empregos.pdf
 1 SOUR 20090113 - Ramiro Silvestre - RG.pdf
 1 SOUR 20131120 - Ramiro Silvestre - Certidao de obito.pdf
+1 _MEM P8290092_2.JPG
+1 _MEM P8290159.JPG
+1 _MEM P8290161.JPG
+1 _MEM P8290134.JPG
+1 _MEM P8310236.JPG
+1 _MEM P8310267.JPG
+1 _MEM P8310273.JPG
+1 _MEM P8310217.JPG
+1 _MEM P8310233.JPG
 1 BIRT
 2 DATE 20 SEP 1938
 2 PLAC Carmo da Cachoeira, Minas Gerais, Brazil
@@ -68,6 +77,10 @@
 1 SOUR 19590127 - Geralda Eugenia Ribeiro - Título Eleitoral.pdf
 1 SOUR 20211126 - Geralda Ribeiro Silvestre - óbito.pdf
 1 _MEM P8290105.JPG
+1 _MEM P8290092.JPG
+1 _MEM P8290112.JPG
+1 _MEM P8290123.JPG
+1 _MEM P8310167.JPG
 1 BIRT
 2 DATE 20 NOV 1936
 2 PLAC Cruzília, Minas Gerais, Brazil
@@ -258,6 +271,11 @@
 1 SOUR 19230402 - Hildebrando Alves Ribeiro Casamento - Certidão.pdf
 1 SOUR 19730820 - Hildebrando Alves Ribeiro - Qualificação.pdf
 1 SOUR 19730920 - Hildebrando Alves Ribeiro - desapropriação.pdf
+1 _MEM P9070116.JPG
+1 _MEM P9070161.JPG
+1 _MEM P9070148.JPG
+1 _MEM P9070303.JPG
+1 _MEM P9070309.JPG
 1 BIRT
 2 DATE 22 APR 1895
 2 PLAC São Miguel do Cajuru, São João del Rei, Minas Gerais, Brazil
@@ -282,6 +300,8 @@
 1 SOUR 19200704 - Maria - batismo.pdf
 1 SOUR 19201030 - batismo de José.pdf
 1 _MEM Zeferina Sergia de Jesus - Maria Salomé de Carvalho e José Eugênio Ribeiro.jpg
+1 _MEM P9070345.JPG
+1 _MEM P9070268.JPG
 1 BIRT
 2 DATE 9 SEP 1905
 2 PLAC São João del Rei, Minas Gerais, Brazil
@@ -296,6 +316,12 @@
 0 @I18@ INDI
 1 NAME maria de jesus alves /ribeiro/
 1 SEX F
+1 _MEM P8310180.JPG
+1 _MEM P9070265.JPG
+1 _MEM P9070290.JPG
+1 _MEM PA120033.JPG
+1 _MEM PA120024.JPG
+1 _MEM PA120036.AVI
 1 BIRT
 2 DATE 15 NOV 1924
 2 PLAC Cruzília, Cruzília, Minas Gerais, Brazil
@@ -307,6 +333,11 @@
 0 @I19@ INDI
 1 NAME Anna Alves /Ribeiro/
 1 SEX F
+1 _MEM P8310185.JPG
+1 _MEM P9060171.JPG
+1 _MEM P8310170.JPG
+1 _MEM P9070127.JPG
+1 _MEM P9070324.JPG
 1 BIRT
 2 DATE 2 JAN 1926
 2 PLAC São Vicente Ferrer, Turvo, Minas Gerais, Brazil
@@ -335,11 +366,15 @@
 1 EVEN
 2 PLAC São Paulo, Brazil
 1 OCCU pubrio
+1 FAMC @F865@
 1 FAMS @F4@
 0 @I21@ INDI
 1 NAME Maria de Lourdes /Ribeiro/
 1 SEX F
 1 SOUR 20060625 - Maria de Lourdes Borges Ribeiro - Certidão de Óbito.pdf
+1 _MEM P8310291.JPG
+1 _MEM P9060206.JPG
+1 _MEM P9070235.JPG
 1 BIRT
 2 DATE 15 NOV 1927
 2 PLAC São Vicente Ferrer, Turvo, Minas Gerais, Brazil
@@ -353,6 +388,9 @@
 1 NAME Nelson Borges /Ribeiro/
 1 SEX M
 1 SOUR 20060625 - Maria de Lourdes Borges Ribeiro - Certidão de Óbito.pdf
+1 _MEM P8310290.JPG
+1 _MEM P8310301.JPG
+1 _MEM P9070235.JPG
 1 BIRT
 2 DATE 1929
 2 PLAC São Sebastião da Vitoria, São João del Rei, Minas Gerais, Brazil
@@ -364,6 +402,12 @@
 0 @I23@ INDI
 1 NAME Terezinha Sergia /Ribeiro/
 1 SEX F
+1 _MEM P9060162.JPG
+1 _MEM P9070256.JPG
+1 _MEM P9060209.JPG
+1 _MEM P9060193.JPG
+1 _MEM P9070371.JPG
+1 _MEM P9220094.JPG
 1 BIRT
 2 DATE 25 SEP 1929
 2 PLAC São Vicente Ferrer, Turvo, Minas Gerais, Brazil
@@ -372,20 +416,25 @@
 2 PLAC São Paulo, São Paulo, Brazil
 1 FAMC @F3@
 1 FAMS @F6@
-1 FAMS @F788@
 0 @I24@ INDI
 1 NAME José Ribeiro Da /Silva/
 1 SEX M
+1 SOUR 19810126 - José Ribeiro da Silva - atestado de óbito.pdf
+1 _MEM P9060197.JPG
+1 _MEM P9060111.JPG
 1 BIRT
 2 DATE 1928
 2 PLAC São João del Rei, Minas Gerais, Brazil
 1 DEAT
 2 DATE 26 JAN 1981
 2 PLAC São Paulo, São Paulo, Brazil
+1 FAMC @F866@
 1 FAMS @F6@
 0 @I25@ INDI
 1 NAME Francisca Alves /Ribeiro/
 1 SEX F
+1 _MEM P9070255.JPG
+1 _MEM P9070254.JPG
 1 BIRT
 2 DATE 19 JAN 1934
 2 PLAC Cruzília, Cruzília, Minas Gerais, Brazil
@@ -408,37 +457,35 @@
 2 PLAC São Paulo, Brazil
 1 FAMS @F7@
 0 @I27@ INDI
-1 NAME Maria Madalena /Batista/
+1 NAME Maria Madalena /Alves/
 1 SEX F
+1 SOUR 19541028 - Maria Madalena Alves - proclamas de casamento.pdf
+1 _MEM P8310201.JPG
+1 _MEM P9060138.JPG
+1 _MEM P9070378.JPG
+1 _MEM P9070362.JPG
 1 BIRT
-2 DATE 1934
-2 PLAC Miraí, Minas Gerais, Brazil
-1 DEAT
-2 DATE 6 MAR 1969
-2 PLAC São Vicente, São Paulo, Brazil
+2 DATE 15 JAN 1932
+2 PLAC Andrelândia, Minas Gerais, Brasil
 1 FAMC @F3@
 1 FAMS @F8@
-1 FAMS @F9@
 0 @I28@ INDI
 1 NAME José Alves de /Oliveira/
 1 SEX M
-1 BIRT
-2 DATE 1921
+1 SOUR 19541028 - Maria Madalena Alves - proclamas de casamento.pdf
+1 _MEM P8310347.JPG
+1 BIRT pedreiro
+2 DATE 29 FEV 1932
+2 PLAC Antônio Carlos, Minas Gerais, Brasil
 1 DEAT
 2 DATE DECEASED
+1 FAMC @F867@
 1 FAMS @F8@
-0 @I29@ INDI
-1 NAME José Alves de /Oliveira/
-1 SEX M
-1 BIRT
-2 DATE 13 FEB 1932
-2 PLAC Antônio Carlos, Minas Gerais, Brazil
-1 DEAT
-2 PLAC São Paulo, São Paulo, Brazil
-1 FAMS @F9@
 0 @I30@ INDI
 1 NAME Eugenia Emilia /Ribeiro/
 1 SEX F
+1 SOUR 19530723 - Eugenia Emília Ribeiro - proclamas de casamento.pdf
+1 _MEM P8310337.JPG
 1 BIRT
 2 DATE 7 SEP 1935
 2 PLAC Cruzília, Cruzília, Minas Gerais, Brazil
@@ -453,17 +500,23 @@
 0 @I31@ INDI
 1 NAME Salvador Martins /Moreno/
 1 SEX M
+1 SOUR 19530723 - Eugenia Emília Ribeiro - proclamas de casamento.pdf
+1 _MEM P8310319.JPG
+1 _MEM P8310312.JPG
+1 _MEM P8310191.JPG
 1 BIRT
 2 DATE 21 APR 1923
 2 PLAC Aguaí, São Paulo, Brazil
 1 DEAT
 2 DATE DECEASED
+1 FAMC @F868@
 1 FAMS @F10@
 0 @I32@ INDI
 1 NAME Isabel Eugenia /Ribeiro/
 1 SEX F
 1 SOUR 19561206 - Isabel Eugenia Ribeiro - proclamas de casamento.pdf
 1 _MEM 1958 - batismo de Raquel Aparecida Lima.jpg
+1 _MEM P8310178.JPG
 1 BIRT
 2 DATE 21 MAY 1938
 2 PLAC Andrelândia, Minas Gerais, Brazil
@@ -475,6 +528,9 @@
 0 @I33@ INDI
 1 NAME miguel arcanjo /lima/
 1 SEX M
+1 _MEM P8290146.JPG
+1 _MEM P8310225.JPG
+1 _MEM P8310315.JPG
 1 BIRT
 2 DATE 12 AUG 1934
 2 PLAC Arcângelo, São João del Rei, Minas Gerais, Brazil
@@ -485,6 +541,8 @@
 0 @I34@ INDI
 1 NAME José Alves /Ribeiro/
 1 SEX M
+1 _MEM P8310306.JPG
+1 _MEM P8310310.JPG
 1 BIRT
 2 DATE 26 AUG 1939
 2 PLAC Andrelândia, Minas Gerais, Brazil
@@ -505,6 +563,10 @@
 0 @I36@ INDI
 1 NAME Maria Irene Alves /Ribeiro/
 1 SEX F
+1 _MEM 1958 - batismo de Raquel Aparecida Lima.jpg
+1 _MEM P8310313.JPG
+1 _MEM P9070377.JPG
+1 _MEM P9070365.JPG
 1 BIRT
 2 DATE 29 JUL 1941
 2 PLAC Andrelândia, Minas Gerais, Brazil
@@ -525,6 +587,15 @@
 0 @I38@ INDI
 1 NAME Joaquim Tarciso Alves /Ribeiro/
 1 SEX M
+1 _MEM P8290111.JPG
+1 _MEM P8310187.JPG
+1 _MEM P8290157.JPG
+1 _MEM PA130071.JPG
+1 _MEM PA130100.JPG
+1 _MEM PA130088.JPG
+1 _MEM PA130077.JPG
+1 _MEM PA130114.JPG
+1 _MEM PA130113.AVI
 1 BIRT
 2 DATE 16 MAR 1944
 2 PLAC Andrelândia, Minas Gerais, Brazil
@@ -533,6 +604,10 @@
 0 @I39@ INDI
 1 NAME Benedita Biagioni da /Silva/
 1 SEX F
+1 _MEM P8310188.JPG
+1 _MEM P9070315.JPG
+1 _MEM PA120017.JPG
+1 _MEM PA120019.JPG
 1 BIRT
 2 DATE 17 JUN 1945
 2 PLAC Ipuiúna, Minas Gerais, Brazil
@@ -543,6 +618,15 @@
 0 @I40@ INDI
 1 NAME elza maria alves /ribeiro/
 1 SEX F
+1 SOUR 19460825 - Elza Maria Ribeiro - batismo.pdf
+1 _MEM P8290099.JPG
+1 _MEM P9070115.JPG
+1 _MEM P9070130.JPG
+1 _MEM P9070163.JPG
+1 _MEM P9070351.JPG
+1 _MEM P9070229.JPG
+1 _MEM P9070376.JPG
+1 _MEM P9070370.JPG
 1 BIRT
 2 DATE 1946
 2 PLAC Andrelândia, Minas Gerais, Brazil
@@ -563,6 +647,7 @@
 1 SOUR 19221015 - Estevao Antonio Dias - Batismo.pdf
 1 SOUR 19260313 - Maria dos Reis Andrade - Batismo.pdf
 1 NOTE padrinhos: Máximo de Mesquita e Maria Benedicta dos Reis
+1 _MEM P8310255.JPG
 1 BIRT
 2 DATE ABT 1891
 2 PLAC Bom Sucesso, Minas Gerais, Brazil
@@ -603,6 +688,7 @@
 1 SEX M
 1 SOUR 19221015 - Estevao Antonio Dias - Batismo.pdf
 1 SOUR 19420308 - Estevao Antonio Dias - Casamento.pdf
+1 _MEM P8310249.JPG
 1 BIRT
 2 DATE 2 SEP 1922
 2 PLAC Lavras, Minas Gerais, Brazil
@@ -849,6 +935,7 @@
 1 NAME Joaquim /Meirelles/
 1 SEX M
 1 SOUR 18761004 - Joaquim Meireles - Batismo.pdf
+1 _MEM PB020022.JPG
 1 BIRT
 2 DATE 26 SEP 1876
 2 PLAC Carmo da Cachoeira, Minas Gerais, Brazil
@@ -973,6 +1060,9 @@
 0 @I73@ INDI
 1 NAME Conceição /Rosa/
 1 SEX F
+1 _MEM PB020031.JPG
+1 _MEM PB020028.JPG
+1 _MEM PB020051.JPG
 1 BIRT
 2 DATE 15 FEB 1921
 2 PLAC Carmo da Cachoeira, Minas Gerais, Brazil
@@ -1003,6 +1093,7 @@
 1 SOUR 18890523 - Inventário - Rita Firmina Leonor.pdf
 1 SOUR 1897-1898 - Recenseamento eleitoral - Ananias e Custódio Alves Lima.pdf
 1 NOTE Listado no Recenseamento eleitoral de 1897-1898
+1 _MEM P9070159.JPG
 1 BIRT
 2 DATE 1 SEP 1861
 2 PLAC Madre de Deus de Minas, Minas Gerais, Brazil
@@ -1020,6 +1111,7 @@
 1 SOUR 18671020 - Maria Cândida da Conceição - batismo.pdf
 1 SOUR 19461225 - Maria Candida da Conceição - reprografia - óbito.pdf
 1 SOUR 19461224 - Maria Cândida da Conceição - Certidão de Óbito.pdf
+1 _MEM P9070156.JPG
 1 BIRT
 2 DATE 20 OCT 1867
 2 PLAC Madre de Deus de Minas, Minas Gerais, Brazil
@@ -2222,7 +2314,7 @@
 1 RESI
 2 PLAC Nossa Senhora da Nazaré, São João del Rei, Minas Gerais, Brazil
 1 FAMC @F67@
-1 FAMS @F71@
+1 FAMS @F866@
 0 @I164@ INDI
 1 NAME Olivia Maria de /Alvarenga/
 1 SEX F
@@ -2246,7 +2338,7 @@
 1 RESI
 2 PLAC Nossa Senhora da Nazaré, São João del Rei, Minas Gerais, Brazil
 1 FAMC @F789@
-1 FAMS @F71@
+1 FAMS @F866@
 0 @I165@ INDI
 1 NAME Francisco Eugênio /Ribeiro/
 1 SEX M
@@ -3301,6 +3393,7 @@
 1 SEX F
 1 SOUR 19130625 - casamento de Antônio Caetano Leite e Ana Isabel de Carvalho.pdf
 1 _MEM Maria Rita de Carvalho e Torquato José de Ávila.jpg
+1 _MEM Eulâmpia Liliosa e João Torquato.jpg
 1 BIRT
 2 DATE 1867
 2 PLAC Nazaré, São João del Rei, Minas Gerais, Brazil
@@ -20245,6 +20338,10 @@
 1 NAME Antonio Bernardino de /Araujo/
 1 SEX M
 1 SOUR 19120113 - Antônio Bernardino de Araújo - segundo casamento.pdf
+1 SOUR 18880208 - casamento de Antônio Bernardino de Araújo e Josefina Bisantina Teixeira.pdf
+1 NOTE casamento realizado em casa de José Venâncio Teixeira
+2 CONT Testemunhas: Querino de Andrade Reis e Joaquim Pedro de Araújo
+1 _MEM Antônio Bernardino de Araújo.jpg
 1 BIRT
 2 DATE 13 JUN 1854
 2 PLAC Fazenda dos Chaves, Madre de Deus de Minas, Minas Gerais, Brasil
@@ -20254,6 +20351,8 @@
 2 DATE 15 JUL 1932
 2 PLAC Fazenda das Bicas, São Vicente de Minas, MG, Brasil
 1 FAMC @F749@
+1 FAMS @F870@
+1 FAMS @F872@
 0 @I1703@ INDI
 1 NAME Joaquim Pedro de /Araújo/
 1 SEX M
@@ -22264,19 +22363,6 @@
 2 DATE 17 MAR 1912
 2 PLAC Madre de Deus, Minas Gerais, Brasil
 1 FAMC @F76@
-0 @I1896@ INDI
-1 NAME José Ribeiro da /Silva/
-1 SEX M
-1 SOUR 19551112 - Terezinha Sergia Ribeiro - casamento.pdf
-1 SOUR 19551019 - Terezinha Sergia Ribeiro - proclamas de casamento.pdf
-1 _MEM José Ribeiro da Silva e Terezinha Sérgia de Jesus.jpg
-1 _MEM José Ribeiro da Silva.jpg
-1 _MEM José Ribeiro da Silva foto2.jpg
-1 BIRT São Sebastião da Vitória
-2 DATE 7 NOV 1928
-2 PLAC São João del Rei, Minas Gerais, Brasil
-1 FAMC @F71@
-1 FAMS @F788@
 0 @I1897@ INDI
 1 NAME Domingos Rodrigues de /Siqueira/
 1 SEX M
@@ -22301,7 +22387,7 @@
 1 DEAT
 2 DATE 19 AGO 1985
 2 PLAC São João del Rei, Minas Gerais, Brasil
-1 FAMC @F71@
+1 FAMC @F866@
 0 @I1900@ INDI
 1 NAME Zeferina Maria da /Silva/
 1 SEX F
@@ -22309,7 +22395,7 @@
 1 BIRT São Sebastião da Vitória
 2 DATE 1917
 2 PLAC São João del Rei, Minas Gerais, Brasil
-1 FAMC @F71@
+1 FAMC @F866@
 1 FAMS @F790@
 0 @I1901@ INDI
 1 NAME Deodato Ribeiro Da /Silva/
@@ -22488,8 +22574,12 @@
 1 NAME Laura /Carvalho/
 1 SEX F
 1 SOUR 19110924 - Laura Carvalho - batismo.pdf
+1 NOTE padrinhos: João Antônio de Carvalho, avô paterno de Laura, e Maria Isabel de Carvalho.
 1 _MEM Laura Carvalho.jpg
 1 _MEM Laura Carvalho 2.webp
+1 BAPM Capela de Nossa Senhora do Carmo do Jaguará
+2 DATE 24 SET 1911
+2 PLAC Nazaré, Minas Gerais, Brasil
 1 FAMC @F111@
 1 FAMS @F801@
 0 @I1923@ INDI
@@ -24550,6 +24640,94 @@
 1 BAPM nascido há um mês
 2 DATE 1 OUT 1861
 2 PLAC São João del Rei, Minas Gerais, Brasil
+0 @I2172@ INDI
+1 NAME Cleide Maria /Arruda/
+1 SEX F
+1 SOUR 19661215 - cleide maria arruda - nascimento.pdf
+1 SOUR P8290138.JPG
+1 _MEM cleide.jpg
+1 BIRT Saúde
+2 DATE 8 DEZ 1966
+2 PLAC São Paulo, São Paulo, Brasil
+1 FAMC @F4@
+0 @I2173@ INDI
+1 NAME Antônio de /Arruda/
+1 SEX M
+1 SOUR 19661215 - cleide maria arruda - nascimento.pdf
+1 FAMS @F865@
+0 @I2174@ INDI
+1 NAME Joaquina /Assunção/
+1 SEX F
+1 SOUR 19661215 - cleide maria arruda - nascimento.pdf
+1 FAMS @F865@
+0 @I2175@ INDI
+1 NAME Teodoro Alves /Monteira/
+1 SEX M
+1 SOUR 19541028 - Maria Madalena Alves - proclamas de casamento.pdf
+1 FAMS @F867@
+0 @I2176@ INDI
+1 NAME Ilydia Alves de /Oliveira/
+1 SEX F
+1 SOUR 19541028 - Maria Madalena Alves - proclamas de casamento.pdf
+1 FAMS @F867@
+0 @I2177@ INDI
+1 NAME Raphael Martins /Moreno/
+1 SEX M
+1 SOUR 19530723 - Eugenia Emília Ribeiro - proclamas de casamento.pdf
+1 FAMS @F868@
+0 @I2178@ INDI
+1 NAME Carmen /Rodrigues/
+1 SEX F
+1 SOUR 19530723 - Eugenia Emília Ribeiro - proclamas de casamento.pdf
+1 FAMS @F868@
+0 @I2179@ INDI
+1 NAME Geni da /Penha/
+1 SEX F
+1 _MEM Geni e Genésio.jpg
+1 BIRT
+2 DATE 1932
+2 PLAC São Sebastião da Vitoria, São João del Rei, Minas Gerais, Brasil
+1 FAMC @F73@
+1 FAMS @F869@
+0 @I2180@ INDI
+1 NAME Genésio /Fernandes/
+1 SEX M
+1 _MEM Geni e Genésio.jpg
+1 FAMS @F869@
+0 @I2181@ INDI
+1 NAME Josephina Bezaltina /Teixeira/
+1 SEX F
+1 SOUR 18880208 - casamento de Antônio Bernardino de Araújo e Josefina Bisantina Teixeira.pdf
+1 _MEM Josephina Bezaltina Teixeira.jpg
+1 FAMC @F871@
+1 FAMS @F870@
+0 @I2182@ INDI
+1 NAME José Venâncio /Teixeira/
+1 SEX M
+1 SOUR 18880208 - casamento de Antônio Bernardino de Araújo e Josefina Bisantina Teixeira.pdf
+1 FAMS @F871@
+0 @I2183@ INDI
+1 NAME Maria Policarpa de Novaes /Teixeira/
+1 SEX F
+1 FAMS @F871@
+0 @I2184@ INDI
+1 NAME Francisca Iria de /Carvalho/
+1 SEX F
+1 SOUR 19120113 - Antônio Bernardino de Araújo - segundo casamento.pdf
+1 FAMC @F873@
+1 FAMS @F872@
+0 @I2185@ INDI
+1 NAME Francisco Baldoino de /Carvalho/
+1 SEX M
+1 SOUR 19120113 - Antônio Bernardino de Araújo - segundo casamento.pdf
+1 _MEM Francisco Balduíno de Carvalho Araújo.jpg
+1 FAMS @F873@
+0 @I2186@ INDI
+1 NAME Anna Mathildes de /Carvalho/
+1 SEX F
+1 SOUR 19120113 - Antônio Bernardino de Araújo - segundo casamento.pdf
+1 _MEM Ana Matildes de Carvalho.jpg
+1 FAMS @F873@
 0 @F1@ FAM
 1 HUSB @I2@
 1 WIFE @I3@
@@ -24596,6 +24774,7 @@
 0 @F4@ FAM
 1 HUSB @I20@
 1 WIFE @I19@
+1 CHIL @I2172@
 1 MARR
 2 DATE 1 de julho de 1948
 2 PLAC Saúde, São Paulo, São Paulo, Brasil
@@ -24615,14 +24794,14 @@
 1 HUSB @I28@
 1 WIFE @I27@
 1 MARR
-2 DATE 3 de janeiro de 1953
-2 PLAC Presidente Prudente, São Paulo, Brasil
-0 @F9@ FAM
-1 HUSB @I29@
-1 WIFE @I27@
+2 DATE 28 OUT 1954
+2 PLAC São Paulo, São Paulo, Brasil
 0 @F10@ FAM
 1 HUSB @I31@
 1 WIFE @I30@
+1 MARR
+2 DATE 23 JUL 1953
+2 PLAC São Paulo, São Paulo, Brasil
 0 @F11@ FAM
 1 HUSB @I33@
 1 WIFE @I32@
@@ -25022,15 +25201,6 @@
 0 @F70@ FAM
 1 HUSB @I160@
 1 WIFE @I162@
-0 @F71@ FAM
-1 HUSB @I163@
-1 WIFE @I164@
-1 CHIL @I1896@
-1 CHIL @I1899@
-1 CHIL @I1900@
-1 MARR
-2 DATE 31 de julho de 1912
-2 PLAC São Sebastião da Vitoria, São João del Rei, Minas Gerais, Brasil
 0 @F72@ FAM
 1 HUSB @I165@
 1 WIFE @I166@
@@ -25041,6 +25211,7 @@
 1 WIFE @I168@
 1 CHIL @I22@
 1 CHIL @I2072@
+1 CHIL @I2179@
 1 MARR
 2 DATE 3 de novembro de 1923
 2 PLAC Conceicao da Barra de Minas, Minas Gerais, Brasil
@@ -29678,10 +29849,15 @@
 1 CHIL @I2117@
 1 MARR
 2 DATE ABT 1873
-0 @F788@ FAM
-1 HUSB @I1896@
-1 WIFE @I23@
+0 @F866@ FAM
+1 HUSB @I163@
+1 WIFE @I164@
+1 CHIL @I24@
+1 CHIL @I1899@
+1 CHIL @I1900@
 1 MARR
+2 DATE 31 de julho de 1912
+2 PLAC São Sebastião da Vitoria, São João del Rei, Minas Gerais, Brasil
 0 @F789@ FAM
 1 HUSB @I1897@
 1 WIFE @I1898@
@@ -30073,4 +30249,45 @@
 0 @F864@ FAM
 1 WIFE @I2169@
 1 CHIL @I2168@
+0 @F865@ FAM
+1 HUSB @I2173@
+1 WIFE @I2174@
+1 CHIL @I20@
+1 MARR
+0 @F867@ FAM
+1 HUSB @I2175@
+1 WIFE @I2176@
+1 CHIL @I28@
+1 MARR
+0 @F868@ FAM
+1 HUSB @I2177@
+1 WIFE @I2178@
+1 CHIL @I31@
+1 MARR
+0 @F869@ FAM
+1 HUSB @I2180@
+1 WIFE @I2179@
+1 MARR
+0 @F870@ FAM
+1 HUSB @I1702@
+1 WIFE @I2181@
+1 MARR
+2 DATE 8 FEV 1888
+2 PLAC Madre de Deus, Minas Gerais, Brasil
+0 @F871@ FAM
+1 HUSB @I2182@
+1 WIFE @I2183@
+1 CHIL @I2181@
+1 MARR
+0 @F872@ FAM
+1 HUSB @I1702@
+1 WIFE @I2184@
+1 MARR
+2 DATE 13 JAN 1912
+2 PLAC Carrancas, Minas Gerais, Brasil
+0 @F873@ FAM
+1 HUSB @I2185@
+1 WIFE @I2186@
+1 CHIL @I2184@
+1 MARR
 0 TRLR
