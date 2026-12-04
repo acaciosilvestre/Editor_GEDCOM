@@ -638,6 +638,7 @@
 1 DEAT
 2 DATE 28 APR 2023
 2 PLAC Ipuiúna, Minas Gerais, Brazil
+1 FAMC @F880@
 1 FAMS @F14@
 0 @I40@ INDI
 1 NAME elza maria alves /ribeiro/
@@ -795,10 +796,11 @@
 2 PLAC Varginha, Minas Gerais, Brazil
 1 FAMS @F19@
 0 @I50@ INDI
-1 NAME Sebastiao Silvestre /Dias/
+1 NAME Sebastião Silvestre /Dias/
 1 SEX M
 1 SOUR 19280927 - Sebastião Antonio Dias - batismo.pdf
 1 SOUR 19280915 - Sebastião Silvestre Dias - Certidão de nascimento.pdf
+1 SOUR 19920926 - Sebastião Silvestre Dias - óbito.pdf
 1 BIRT
 2 DATE 2 JAN 1928
 2 PLAC São Tiago, São Tiago, Minas Gerais, Brazil
@@ -927,6 +929,7 @@
 0 @I60@ INDI
 1 NAME Maria das Gracas /Adão/
 1 SEX F
+1 SOUR 20200912 -Maria das Graças Dias - óbito.pdf
 1 BIRT
 2 DATE 6 MAR 1943
 2 PLAC Carmo da Cachoeira, Minas Gerais, Brazil
@@ -1183,6 +1186,8 @@
 0 @I80@ INDI
 1 NAME Sebastião Alves /Ribeiro/
 1 SEX M
+1 SOUR 18980312 - Sebastião Alves Ribeiro - batismo.pdf
+1 SOUR 19791124 - Sebastião Alves Ribeiro - certidão de óbito.pdf
 1 BIRT
 2 DATE 29 JAN 1898
 2 PLAC São João del Rei, Minas Gerais, Brazil
@@ -1317,6 +1322,7 @@
 1 NAME Evilazio Eugenio /Ribeiro/
 1 SEX M
 1 SOUR 19091006 - Evilasio Eugenio Ribeiro - batismo.pdf
+1 SOUR 19820720 - Evilázio Eugênio Ribeiro - óbito.pdf
 1 BIRT
 2 DATE 20 SEP 1907
 2 PLAC Madre de Deus do Rio Grande, Turvo, Minas Gerais, Brazil
@@ -1406,6 +1412,7 @@
 1 SOUR 19390722 - José Lourenço da Silva - casamento.pdf
 1 SOUR 19390722 - José Lourenço da Silva - casamento - outro registro.pdf
 1 SOUR 19390000 - José Lourenço e Emília - habilitação ao casamento.pdf
+1 SOUR 19390606 - Emília Nunes - batismo.jpg
 1 BIRT
 2 DATE 20 NOV 1920
 2 PLAC Encruzilhada, Minas Gerais, Brazil
@@ -24885,6 +24892,48 @@
 2 PLAC Piedade do Rio Grande, Minas Gerais, Brasil
 1 FAMC @F34@
 1 FAMS @F878@
+0 @I2201@ INDI
+1 NAME natimorto
+1 SEX U
+1 SOUR 19660705 - natimorto.pdf
+1 DEAT
+2 DATE 5 JUL 1966
+2 PLAC São Paulo, São Paulo, Brasil
+1 FAMC @F14@
+0 @I2202@ INDI
+1 NAME Ildebrando Biagioni /Ribeiro/
+1 SEX M
+1 BIRT
+2 DATE 29 JUL 1967
+2 PLAC Ipuiúna, Minas Gerais, Brasil
+1 FAMC @F14@
+0 @I2203@ INDI
+1 NAME Irineu Biagioni /Ribeiro/
+1 SEX M
+1 BIRT
+2 DATE 22 SET 1968
+1 FAMC @F14@
+0 @I2204@ INDI
+1 NAME Celeste Biagioni /Ribeiro/
+1 SEX F
+1 BIRT
+2 DATE 25 FEV 1977
+2 PLAC Ipuiúna, Minas Gerais, Brasil
+1 FAMC @F14@
+0 @I2205@ INDI
+1 NAME Angelino /Biagioni/
+1 SEX M
+1 BIRT
+2 DATE ABT 1912
+2 PLAC Minas Gerais, Brasil
+1 FAMS @F880@
+0 @I2206@ INDI
+1 NAME Maria Amaro de /Jesus/
+1 SEX F
+1 BIRT
+2 DATE ABT 1919
+2 PLAC Minas Gerais, Brasil
+1 FAMS @F880@
 0 @F1@ FAM
 1 HUSB @I2@
 1 WIFE @I3@
@@ -24978,6 +25027,10 @@
 0 @F14@ FAM
 1 HUSB @I38@
 1 WIFE @I39@
+1 CHIL @I2201@
+1 CHIL @I2202@
+1 CHIL @I2203@
+1 CHIL @I2204@
 1 MARR
 2 DATE 25 de dezembro de 1965
 2 PLAC Ipuiúna, Minas Gerais, Brasil
@@ -30477,5 +30530,10 @@
 1 HUSB @I169@
 1 WIFE @I170@
 1 CHIL @I1901@
+1 MARR
+0 @F880@ FAM
+1 HUSB @I2205@
+1 WIFE @I2206@
+1 CHIL @I39@
 1 MARR
 0 TRLR
