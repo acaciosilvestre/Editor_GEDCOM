@@ -314,11 +314,12 @@
 1 FAMC @F35@
 1 FAMS @F3@
 0 @I18@ INDI
-1 NAME maria de jesus alves /ribeiro/
+1 NAME Maria de Jesus Alves /Ribeiro/
 1 SEX F
 1 SOUR 19471211 - Maria de Jesus Alves Ribeiro - Certidão de Nascimento.pdf
 1 SOUR 19231115 - MARIA DE JESUS ALVES RIBEIRO - Nascimento - Certidão.pdf
 1 SOUR 20110221 - Maria de Jesus Alves Ribeiro - pesquisa de óbito.pdf
+1 NOTE Nasceu na fazenda Farinha Podre, dos avós maternos.
 1 _MEM P8310180.JPG
 1 _MEM P9070265.JPG
 1 _MEM P9070290.JPG
@@ -338,6 +339,7 @@
 1 SEX F
 1 SOUR 19480701 - Anna Alves Ribeiro - proclamas de casamento.pdf
 1 SOUR 19480701 - casamenro de Laurindo Arruda e Anna Alves Ribeiro.pdf
+1 NOTE Nasceu na fazenda Porto de Serafins, de Joaquim Batista de Carvalho e D. Emídia Augusta de Carvalho. Segundo a tradição oral, Joaquim Batista e Emídia Augusta foram padrinhos de Anna Alves Ribeiro
 1 _MEM P8310185.JPG
 1 _MEM P9060171.JPG
 1 _MEM P8310170.JPG
@@ -377,6 +379,7 @@
 1 NAME Maria de Lourdes /Ribeiro/
 1 SEX F
 1 SOUR 20060625 - Maria de Lourdes Borges Ribeiro - Certidão de Óbito.pdf
+1 NOTE Segundo a tradição oral, nasceu na fazenda Jeribá, de José Estevam de Carvalho
 1 _MEM P8310291.JPG
 1 _MEM P9060206.JPG
 1 _MEM P9070235.JPG
@@ -409,6 +412,8 @@
 1 SEX F
 1 SOUR 19551019 - Terezinha Sergia Ribeiro - proclamas de casamento.pdf
 1 SOUR 19551112 - Terezinha Sergia Ribeiro - casamento.pdf
+1 NOTE Segundo a tradição oral, nasceu na fazenda Jeribá, de José Estevam de Carvalho
+2 CONT 
 1 _MEM P9060162.JPG
 1 _MEM P9070256.JPG
 1 _MEM P9060209.JPG
@@ -441,6 +446,8 @@
 0 @I25@ INDI
 1 NAME Francisca Alves /Ribeiro/
 1 SEX F
+1 SOUR 19340119 - Francisca Alves Ribeiro - nascimento.pdf
+1 NOTE Segundo a tradição oral, nasceu nas terras da Mãecota (Maria Cândida da Conceição)
 1 _MEM P9070255.JPG
 1 _MEM P9070254.JPG
 1 BIRT
@@ -493,6 +500,8 @@
 1 NAME Eugenia Emilia /Ribeiro/
 1 SEX F
 1 SOUR 19530723 - Eugenia Emília Ribeiro - proclamas de casamento.pdf
+1 SOUR 19360607 - Emília filha de Hildebrando Alves Ribeiro e Zeferina Sergia de Jesus.pdf
+1 NOTE Segundo a tradição oral, nasceu nas terras da Mãecota (Maria Cândida da Conceição)
 1 _MEM P8310337.JPG
 1 BIRT
 2 DATE 7 SEP 1935
@@ -2425,10 +2434,11 @@
 2 DATE 29 OCT 1952
 2 PLAC Madre de Deus de Minas, Minas Gerais, Brazil
 1 FAMC @F67@
-1 FAMS @F74@
+1 FAMS @F879@
 0 @I170@ INDI
-1 NAME Francisca Bernadina Da /Silva/
+1 NAME Francisca Bernardina Da /Silva/
 1 SEX F
+1 SOUR 19790404 - Deodato Ribeiro Da Silva - óbito.pdf
 1 BIRT
 2 DATE 3 JAN 1880
 2 PLAC Nossa Senhora da Piedade do Rio Grande, Turvo, Minas Gerais, Brazil
@@ -2436,7 +2446,7 @@
 2 DATE 15 FEB 1880
 1 DEAT
 2 PLAC São Paulo, São Paulo, Brazil
-1 FAMS @F74@
+1 FAMS @F879@
 0 @I171@ INDI
 1 NAME Holanda /Ribeiro/
 1 SEX F
@@ -2524,6 +2534,7 @@
 0 @I177@ INDI
 1 NAME João Torquato de /Carvalho/
 1 SEX M
+1 _MEM 19090620 - Torquato filho de Jõao Torquato de Carvalho e Eulâmpia Liliosa de Carvalho.pdf
 1 BIRT
 2 DATE 28 JUL 1887
 2 PLAC Minas Gerais, Brazil
@@ -6990,6 +7001,8 @@
 1 SOUR 18370612 - Francisco Antonio de Carvalho - inventário.pdf
 1 SOUR 18320505 - Francisco Antonio de Carvalho - O astro de minas ed693.jpg
 1 SOUR 18330419 - Francisco Antonio de Carvalho - O astro de minas ed849.jpg
+1 SOUR 18310000 - Delphina Henriqueta Julia - mapa de população.pdf
+1 SOUR 18310000 - Delphina Henriqueta Julia - mapa de população pt2.pdf
 1 BIRT
 2 DATE 1798
 2 PLAC Arcângelo, São João del Rei, Minas Gerais, Brazil
@@ -20841,6 +20854,7 @@
 2 DATE 1878
 2 PLAC São Miguel do Cajuru, Minas Gerais, Brasil
 1 FAMC @F752@
+1 FAMS @F877@
 0 @I1745@ INDI
 1 NAME Francisco Ferreira /Machado/
 1 SEX M
@@ -22421,6 +22435,7 @@
 1 DEAT
 2 DATE 4 ABR 1979
 2 PLAC São João del Rei, Minas Gerais, Brasil
+1 FAMC @F879@
 1 FAMS @F790@
 0 @I1902@ INDI
 1 NAME Claudina Justiniana de /Jesus/
@@ -24793,6 +24808,83 @@
 1 SOUR 20050301 - óbito de Arcelino Ramos da Silva.pdf
 1 SOUR 19670404 - óbito de Manoel Arcelino Ramos.pdf
 1 FAMS @F875@
+0 @I2193@ INDI
+1 NAME Joaquim Batista de /Carvalho/
+1 SEX M
+1 SOUR 19110531 - Geraldo filho de Joaquim Batista de Carvalho Resende.pdf
+1 SOUR 19810721 - José Estevam de Carvalho - óbito.pdf
+1 _MEM Joaquim Batista de Carvalho e Emídia.jpg
+1 BIRT Cajurú
+2 DATE 25 SET 1878
+2 PLAC São João del Rei, Minas Gerais, Brasil
+1 FAMC @F787@
+1 FAMS @F876@
+0 @I2194@ INDI
+1 NAME Emídia Augusta de /Carvalho/
+1 SEX F
+1 SOUR 19110531 - Geraldo filho de Joaquim Batista de Carvalho Resende.pdf
+1 SOUR 19810721 - José Estevam de Carvalho - óbito.pdf
+1 NOTE bisneta paterna de João Antônio de Araújo Cerqueira e Francisca Iria de Paula
+1 _MEM Joaquim Batista de Carvalho e Emídia.jpg
+1 BIRT São Miguel do Cajurú
+2 DATE ABT 1880
+2 PLAC São João del Rei, Minas Gerais, Brasil
+1 FAMC @F873@
+1 FAMS @F876@
+0 @I2195@ INDI
+1 NAME Torquato
+1 SEX M
+1 SOUR 19090620 - Torquato filho de Jõao Torquato de Carvalho e Eulâmpia Liliosa de Carvalho.pdf
+1 NOTE padrinhos: Torquato José de Ávila e Emídia Augusta de Carvalho
+1 BAPM
+2 DATE 20 JUN 1909
+2 PLAC São Vicente Ferrer, Minas Gerais, Brasil
+1 FAMC @F77@
+0 @I2196@ INDI
+1 NAME José Estevam de /Carvalho/
+1 SEX M
+1 SOUR 19810721 - José Estevam de Carvalho - óbito.pdf
+1 DEAT carpinteiro
+2 DATE 21 JUL 1981
+2 PLAC São Paulo, São Paulo, Brasil
+1 FAMC @F876@
+0 @I2197@ INDI
+1 NAME Geraldo
+1 SEX M
+1 SOUR 19110531 - Geraldo filho de Joaquim Batista de Carvalho Resende.pdf
+1 BAPM
+2 DATE 31 MAI 1911
+2 PLAC São Vicente Ferrer, Minas Gerais, Brasil
+0 @I2198@ INDI
+1 NAME Ana Cândida da /Silva/
+1 SEX F
+1 FAMS @F877@
+0 @I2199@ INDI
+1 NAME Antônio Dirceu /Ribeiro/
+1 SEX M
+1 SOUR 19420315 - Antônio Dirceu Ribeiro.pdf
+1 SOUR 19690719 - casamento de Antônio Dirceu Ribeiro.pdf
+1 SOUR 19830724 - óbito de Antônio Dirceu Ribeiro.pdf
+1 NOTE Segundo a tradição oral, foi atropelado em cima de sua bicicleta no acostamento da rodovia em circunstâncias suspeitas.
+1 BIRT
+2 DATE 15 MAR 1942
+2 PLAC Piedade do Rio Grande, Minas Gerais, Brasil
+1 DEAT TRAUMATISMO CRANIO ENCEFALICO
+2 DATE 24 JUL 1983
+2 PLAC Ipuiúna, Minas Gerais, Brasil
+1 FAMC @F790@
+1 FAMS @F878@
+0 @I2200@ INDI
+1 NAME Ana Cândida /Ribeiro/
+1 SEX F
+1 SOUR 19690719 - casamento de Antônio Dirceu Ribeiro.pdf
+1 SOUR 19830724 - óbito de Antônio Dirceu Ribeiro.pdf
+1 SOUR 19500602 - Ana Cândida de Jesus.pdf
+1 BIRT Sobrinha de Hildebrando Alves Ribeiro
+2 DATE 2 JUN 1950
+2 PLAC Piedade do Rio Grande, Minas Gerais, Brasil
+1 FAMC @F34@
+1 FAMS @F878@
 0 @F1@ FAM
 1 HUSB @I2@
 1 WIFE @I3@
@@ -25009,6 +25101,7 @@
 1 HUSB @I83@
 1 WIFE @I84@
 1 CHIL @I2114@
+1 CHIL @I2200@
 1 MARR
 2 DATE 22 de junho de 1972
 2 PLAC Ipuiúna, Minas Gerais, Brasil
@@ -25281,11 +25374,6 @@
 1 MARR
 2 DATE 3 de novembro de 1923
 2 PLAC Conceicao da Barra de Minas, Minas Gerais, Brasil
-0 @F74@ FAM
-1 HUSB @I169@
-1 WIFE @I170@
-1 MARR
-2 PLAC São Sebastião da Vitoria, São João del Rei, Minas Gerais, Brasil
 0 @F75@ FAM
 1 HUSB @I135@
 1 WIFE @I172@
@@ -25310,6 +25398,7 @@
 1 HUSB @I177@
 1 WIFE @I176@
 1 CHIL @I1921@
+1 CHIL @I2195@
 1 MARR
 2 DATE 20 de janeiro de 1907
 2 PLAC Madre de Deus de Minas, Minas Gerais, Brazil
@@ -29913,6 +30002,7 @@
 1 CHIL @I1892@
 1 CHIL @I1883@
 1 CHIL @I2117@
+1 CHIL @I2193@
 1 MARR
 2 DATE ABT 1873
 0 @F866@ FAM
@@ -29934,6 +30024,7 @@
 0 @F790@ FAM
 1 HUSB @I1901@
 1 WIFE @I1900@
+1 CHIL @I2199@
 1 MARR
 0 @F791@ FAM
 1 HUSB @I129@
@@ -30355,6 +30446,7 @@
 1 HUSB @I2185@
 1 WIFE @I2186@
 1 CHIL @I2184@
+1 CHIL @I2194@
 1 MARR
 0 @F874@ FAM
 1 HUSB @I2189@
@@ -30365,5 +30457,25 @@
 1 HUSB @I2192@
 1 WIFE @I2191@
 1 CHIL @I37@
+1 MARR
+0 @F876@ FAM
+1 HUSB @I2193@
+1 WIFE @I2194@
+1 CHIL @I2196@
+1 MARR
+0 @F877@ FAM
+1 HUSB @I1744@
+1 WIFE @I2198@
+1 MARR
+0 @F878@ FAM
+1 HUSB @I2199@
+1 WIFE @I2200@
+1 MARR
+2 DATE 19 JUL 1969
+2 PLAC Ipuiúna, Minas Gerais, Brasil
+0 @F879@ FAM
+1 HUSB @I169@
+1 WIFE @I170@
+1 CHIL @I1901@
 1 MARR
 0 TRLR
